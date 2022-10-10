@@ -2,8 +2,8 @@
 - Download and extract latest stable [source code](https://github.com/jc3213/download_with_aria2/releases/latest)
 
 ## Windows
-- Download [7-zip standalone console v22.01](https://www.7-zip.org/a/7z2201-extra.7z)
-- Put `7za.exe` and `7za.dll` into the same folder with `win_build.cmd`
+- Download and extract [7-zip standalone console v22.01](https://www.7-zip.org/a/7z2201-extra.7z)
+- Put `7za.exe` and `7za.dll` into the same folder of the source code
 - Run `win_build.cmd` and follow the instructions
 
 ## Linux
