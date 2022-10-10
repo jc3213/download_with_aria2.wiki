@@ -2,12 +2,12 @@
 - Download latest stable [source code](https://github.com/jc3213/download_with_aria2/releases/latest)
 - Extract source code
 
-#### Windows
+## Windows
 - Download [7-zip standalone console v22.01](https://www.7-zip.org/a/7z2201-extra.7z)
 - Put `7za.exe` and `7za.dll` into the same folder with `win_build.cmd`
 - Run `win_build.cmd` and follow the instructions
 
-#### Linux
+## Linux
 - Install `zip` from software sources or elsewhere.
 - Run `linux_build.sh` and follow the instructions
 - If the browser parameter `firefox` or `chromium` is specified, the extension can be compiled without interaction.
