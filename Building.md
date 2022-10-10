@@ -1,6 +1,5 @@
 ## First of all
-- Download latest stable [source code](https://github.com/jc3213/download_with_aria2/releases/latest)
-- Extract source code
+- Download and extract latest stable [source code](https://github.com/jc3213/download_with_aria2/releases/latest)
 
 ## Windows
 - Download [7-zip standalone console v22.01](https://www.7-zip.org/a/7z2201-extra.7z)
