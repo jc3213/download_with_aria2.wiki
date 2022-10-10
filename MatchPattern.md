@@ -1,6 +1,10 @@
 # How does match pattern work
 Match pattern is used to matching the hostname of `referer` of the download. See the example below\
-**[Space] is recommendded to split match patterns**
+
+# How to use many match patterns
+[**Space**] is recommendded to split match patterns
+
+# Sample of match pattern
 
 ### referer
 https://www.university.org.eu:8080/myhome/?uid=somenumber
@@ -12,7 +16,7 @@ www.university.org.eu
 eu\
 org.eu\
 university.org.eu [**recommendded**]\
-www.university.org.eu\
+www.university.org.eu
 
-### whats in options
-university.org.eu some_other_match_pattern
+### write in options
+`university.org.eu drive.google.com msdn.microsoft.com`
