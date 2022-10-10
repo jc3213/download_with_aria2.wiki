@@ -26,7 +26,7 @@
 - `File Extensions`
 - `Inlucde Domains` and `Exclude Domains` use [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
 
-# Built-in `Aria2 Web Manager`
+# Built-in Aria2 Web Manager
 - Support keyboard shortcut
     - Default: `Alt` + `2`
     - Chromium: `chrome://extensions/shortcuts/`
