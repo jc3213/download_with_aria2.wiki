@@ -1,4 +1,4 @@
-## Common
+## First of all
 - Download latest stable [source code](https://github.com/jc3213/download_with_aria2/releases/latest)
 - Extract source code
 
