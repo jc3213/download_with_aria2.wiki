@@ -1,4 +1,4 @@
-# Running status indicator
+## Running status indicator
 - **Manifest V2**
     - Idle: **Empty**
     - Active: Light Blue **Number**
@@ -7,18 +7,18 @@
     - Active: Blue **R**
     - Error: Red **E**
 
-# Support notifications
+## Support notifications
 - Event `When Downloads Start`
 - Event `When Downlods Complete` [**Not supported in Manifest V3**]
 - `Do Nothing`: Don't show notifications
 - `Notify Me`: Show notifications
 
-# Support proxy server
+## Support proxy server
 - Protocol: `http` or `https`
 - `Proxy Server` will be load if you press the `🔖` button
 - `Use Proxy` → `Switch` uses [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
 
-# Capture browser downloads
+## Capture browser downloads
 - Switchable APIs  [**Firefox Only**]
     - `downloads API` [**Default**]
     - `webRequest API` [**MIME type "application/\*" only**]
@@ -26,7 +26,7 @@
 - `File Extensions`
 - `Inlucde Domains` and `Exclude Domains` use [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
 
-# Built-in Aria2 Web Manager
+## Built-in Aria2 Web Manager
 - Support keyboard shortcut
     - Default: `Alt` + `2`
     - Chromium: `chrome://extensions/shortcuts/`
