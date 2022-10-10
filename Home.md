@@ -7,13 +7,13 @@
     - Active: Blue **R**
     - Error: Red **E**
 
-## Support notifications
-- Event `When Downloads Start`
-- Event `When Downlods Complete` [**Not supported in Manifest V3**]
-- `Do Nothing`: Don't show notifications
-- `Notify Me`: Show notifications
+## Notification events
+- Event: `When Downloads Start`
+- Event: `When Downlods Complete` [**Not supported in Manifest V3**]
+- Method: `Do Nothing`: Don't show notifications
+- Method: `Notify Me`: Show notifications
 
-## Support proxy server
+## Proxy server for download
 - Protocol: `http` or `https`
 - `Proxy Server` will be load if you press the `🔖` button
 - `Use Proxy` → `Switch` uses [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
