@@ -3,11 +3,14 @@
 - Open `chrome://extensions/shortcuts/` in Chromium browser to change shortcut
 - Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
 
-## Options Button
-- Open **Options** Window
+## New Button
+- Open [New Task Window](#new-download-window)
 
 ## Purge Button
 - Clear all **Stopped** task queue 
+
+## Options Button
+- Open **Options** Window
 
 ## Task Queue 
 - Active
@@ -23,7 +26,7 @@
 - Parse downloads from `.json`, `.metalink`, `.meta4` file content
 - JSON syntax {**url**: `string`, **options**: `object`} [**[about options](https://aria2.github.io/manual/en/html/aria2c.html#options)**]
 
-## Task Detail Window
+## Task Manager Window
 - Change current task options
 - Change selected files for bittorrent downloads
 - Add or remove download uris for http/ftp downloads
