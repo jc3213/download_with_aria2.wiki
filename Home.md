@@ -26,18 +26,7 @@
 - `File Extensions`
 - `Inlucde Domains` and `Exclude Domains` use [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
 
-## Built-in Aria2 Web Manager
-- Support keyboard shortcut
-    - Default: `Alt` + `2`
-    - Chromium: `chrome://extensions/shortcuts/`
-    - Firefox: `about:addons` → `⚙` → `Manage Extension Shortcuts`
-- Filter task queues `Active`, `Stopped`, and `Removed`
-- `New Task` page with extra options
-    - Upload `.torrent`, `.json`, `.metalink`, and `.meta4` files [**Chromium Only**]
-    - Parse downloads from `.json`, `.metalink`, `.meta4` file content
-    - JSON syntax {`url`: **string**, `options`: **object**} [**[about options](https://aria2.github.io/manual/en/html/aria2c.html#options)**]
-- `Task Manager` that can change options for downloads
-    - Change selected files for bittorrent downloads
-    - Add or remove download uris for http/ftp downloads
-- `Options` page for the extension
-- `Global Options` page for aria2 jsonrpc
+## Web Manager
+- [Built-in](https://github.com/jc3213/download_with_aria2/wiki/WebManager)
+- [Aria2 WebUI](https://ziahamza.github.io/webui-aria2/)
+- [Yet Another Aria2 Web Frontend](http://binux.github.io/yaaw/demo/)
