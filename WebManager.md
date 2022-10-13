@@ -3,16 +3,16 @@
 - Open `chrome://extensions/shortcuts/` in Chromium browser to change shortcut
 - Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
 
-## New Button
+## New button
 - Open [New Task Window](#new-download-window)
 
-## Purge Button
+## Purge button
 - Clear all **Stopped** task queue 
 
-## Options Button
+## Options button
 - Open **Options** Window
 
-## Task Queue 
+## Task queue
 - Active
    - Tasks those status are `active`
 - Waiting
