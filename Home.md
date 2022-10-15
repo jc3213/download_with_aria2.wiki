@@ -26,7 +26,7 @@
 - `File Extensions`
 - `Inlucde Domains` and `Exclude Domains` use [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
 
-## Web Manager
+## Original Web Manager
 - [Built-in Web Manager](//github.com/jc3213/download_with_aria2/wiki/WebManager)
 - [Aria2 WebUI](https://ziahamza.github.io/webui-aria2/)
 - [Yet Another Aria2 Web Frontend](http://binux.github.io/yaaw/demo/)
