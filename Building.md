@@ -3,7 +3,7 @@
 
 ## Windows
 - Download [7-zip standalone console v22.01](https://www.7-zip.org/a/7z2201-extra.7z)
-- Extract `7za.exe` and `7za.dll` into the same folder of the source code
+- Extract `7za.exe` and `7za.dll` into the same folder with `win_build.cmd`
 - Run `win_build.cmd` and follow the instructions
 
 ## Linux
