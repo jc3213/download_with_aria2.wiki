@@ -27,4 +27,4 @@
 - `Inlucde Domains` and `Exclude Domains` use [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Built-in Web Manager
-- [Usage](//github.com/jc3213/download_with_aria2/wiki/WebManager)
+- [Manual](//github.com/jc3213/download_with_aria2/wiki/WebManager)
