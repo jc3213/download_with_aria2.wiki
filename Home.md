@@ -10,8 +10,8 @@
 ## Keyboard shortcut
 - Open `chrome://extensions/shortcuts/` in Chromium browser to remap shortcuts
 - Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
-- Open Web Manager: `Alt+2` **default**
-- Open New Download Window: `Alt+Shift+2` **default**
+- [Open Web Manager](//github.com/jc3213/download_with_aria2/wiki/WebManager): `Alt+2` **default**
+- [Open New Download](//github.com/jc3213/download_with_aria2/wiki/NewDownload): `Alt+Shift+2` **default**
 
 ## Notification events
 - Event: `When Downloads Start`
