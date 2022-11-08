@@ -10,8 +10,8 @@
 ## Keyboard shortcut
 - Open `chrome://extensions/shortcuts/` in Chromium browser to remap shortcuts
 - Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
-- [Open Web Manager](//github.com/jc3213/download_with_aria2/wiki/WebManager): `Alt+2` **default**
-- [Open New Download](//github.com/jc3213/download_with_aria2/wiki/NewDownload): `Alt+Shift+2` **default**
+- [Open Web Manager](/jc3213/download_with_aria2/wiki/WebManager): `Alt+2` **default**
+- [Open New Download](/jc3213/download_with_aria2/wiki/NewDownload): `Alt+Shift+2` **default**
 
 ## Notification events
 - Event: `When Downloads Start`
@@ -22,7 +22,7 @@
 ## Proxy server for download
 - Protocol: `http` or `https`
 - `Proxy Server` will be load if you press the `🔖` button
-- `Use Proxy` → `Switch` uses [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
+- `Use Proxy` → `Switch` uses [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Capture browser downloads
 - Switchable APIs  [**Firefox Only**]
@@ -30,7 +30,4 @@
     - `webRequest API` [**MIME type "application/\*" only**]
 - `File Size` [**MB**]
 - `File Extensions`
-- `Inlucde Domains` and `Exclude Domains` use [match pattern](//github.com/jc3213/download_with_aria2/wiki/MatchPattern)
-
-## Built-in Web Manager
-- [Manual](//github.com/jc3213/download_with_aria2/wiki/WebManager)
+- `Inlucde Domains` and `Exclude Domains` use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
