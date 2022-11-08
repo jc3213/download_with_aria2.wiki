@@ -8,11 +8,9 @@
     - Error: Red **E**
 
 ## Keyboard shortcut
-- Chromium: 
-    - Open `chrome://extensions/shortcuts/`
-- Firefox: 
-    - Open `about:addons`, click the `⚙` icon and choose `Manage Extension Shortcuts`
-- Active the extension aka [Open web manager](/jc3213/download_with_aria2/wiki/WebManager)
+- Chromium: Open `chrome://extensions/shortcuts/`
+- Firefox: Open `about:addons`, click `⚙️`, and then choose `Manage Extension Shortcuts`
+- Active the extension, aka [Open web manager](/jc3213/download_with_aria2/wiki/WebManager)
     - Default: `Alt+2`
 - [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload)
     - Default: `Alt+Shift+2`
