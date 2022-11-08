@@ -1,8 +1,3 @@
-## Keyboard shortcut
-- The default shortcut `Alt+2`
-- Open `chrome://extensions/shortcuts/` in Chromium browser to change shortcut
-- Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
-
 ## New button
 - Open [New Task Window](#new-download-window)
 
