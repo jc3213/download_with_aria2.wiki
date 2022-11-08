@@ -7,6 +7,12 @@
     - Active: Blue **R**
     - Error: Red **E**
 
+## Keyboard shortcut
+- Open `chrome://extensions/shortcuts/` in Chromium browser to remap shortcuts
+- Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
+- Open Web Manager: `Alt+2` **default**
+- Open New Download Window: `Alt+Shift+2` **default**
+
 ## Notification events
 - Event: `When Downloads Start`
 - Event: `When Downlods Complete` [**Not supported in Manifest V3**]
