@@ -8,10 +8,14 @@
     - Error: Red **E**
 
 ## Keyboard shortcut
-- Open `chrome://extensions/shortcuts/` in Chromium browser to remap shortcuts
-- Open `about:addons` in Firefox, then click the `⚙` icon and choose `Manage Extension Shortcuts`
-- [Open Web Manager](/jc3213/download_with_aria2/wiki/WebManager): `Alt+2` **default**
-- [Open New Download](/jc3213/download_with_aria2/wiki/NewDownload): `Alt+Shift+2` **default**
+- Chromium: 
+    - Open `chrome://extensions/shortcuts/`
+- Firefox: 
+    - Open `about:addons`, click the `⚙` icon and choose `Manage Extension Shortcuts`
+- Active the extension aka [Open web manager](/jc3213/download_with_aria2/wiki/WebManager)
+    - Default: `Alt+2`
+- [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload)
+    - Default: `Alt+Shift+2`
 
 ## Notification events
 - Event: `When Downloads Start`
