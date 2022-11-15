@@ -29,8 +29,6 @@
 ## Notification events
 - Event: `When Downloads Start`
 - Event: `When Downlods Complete` [**Not supported in Manifest V3**]
-- Method: `Do Nothing`: Don't show notifications
-- Method: `Notify Me`: Show notifications
 
 ## Proxy server for download
 - Protocol: `http` or `https`
