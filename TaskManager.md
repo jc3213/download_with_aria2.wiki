@@ -26,7 +26,14 @@
 
 #### Task name
 - Task name
-- Click to return [main window](
-- Change current task options
+- Click to return [main window](/jc3213/download_with_aria2/wiki/TaskManager#main-window)
+
+#### Task information
+
+#### Task bandwith
+
+#### Task files
 - Change selected files for bittorrent downloads
+
+#### Task uris
 - Add or remove download uris for http/ftp downloads
