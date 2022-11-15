@@ -1,4 +1,4 @@
-## Shortcuts
+## Keyboard shortcut
 - `Alt+S`: trigger `Submit` button
 - `Ctrl+Enter`: trigger `Submit` button
 
