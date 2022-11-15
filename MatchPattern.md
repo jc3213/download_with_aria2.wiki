@@ -1,5 +1,5 @@
 ## How does match pattern work
-Match pattern is used to matching the hostname of `referer` of the download
+Match pattern is used for matching the hostname of `referer` of the download
 
 ## How to use match patterns
 **SPACE** is recommendded to split match patterns
