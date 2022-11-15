@@ -7,10 +7,15 @@
     - `--rpc-secret=${YOUR TOKEN}`
 - Install the [extension](jc3213/download_with_aria2#readme) for your browser
 
-## Shortcuts
-- [Activate this extension](/jc3213/download_with_aria2/wiki/WebManager): `Alt+2`
-- [Change extension options](/jc3213/download_with_aria2/wiki/Otions): `Alt+Shift+A`
-- [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload): `Alt+Shift+2`
+## Keyboard shortcut
+- Chromium: Open `chrome://extensions/shortcuts/`
+- Firefox: Open `about:addons`, click `⚙️`, and then choose `Manage Extension Shortcuts`
+- [Active the extension](/jc3213/download_with_aria2/wiki/TaskManager)
+    - Default: `Alt+2`
+- [Change extension options](/jc3213/download_with_aria2/wiki/Options)
+    - Default: `Alt+Shift+A`
+- [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload)
+    - Defalut: `Alt+Shift+2`
 
 ## Running status indicator
 - **Manifest V2**
@@ -20,14 +25,6 @@
 - **Manifest V3**
     - Active: Blue **R**
     - Error: Red **E**
-
-## Keyboard shortcut
-- Chromium: Open `chrome://extensions/shortcuts/`
-- Firefox: Open `about:addons`, click `⚙️`, and then choose `Manage Extension Shortcuts`
-- Active the extension, aka [Open web manager](/jc3213/download_with_aria2/wiki/WebManager)
-    - Default: `Alt+2`
-- [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload)
-    - Default: `Alt+Shift+2`
 
 ## Notification events
 - Event: `When Downloads Start`
