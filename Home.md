@@ -22,10 +22,9 @@
     - Defalut: `Alt+Shift+2`
 
 ## Running status indicator
-- **Manifest V2**
-    - Idle: **Empty**
-    - Active: Light Blue **Number** [**Not supported in Manifest V3**]
-    - Error: Red **E**
+- Idle: **Empty**
+- Active: Light Blue **Number** [**Not supported in Manifest V3**]
+- Error: Red **E**
 
 ## Notification events
 - Event: `When Downloads Start`
