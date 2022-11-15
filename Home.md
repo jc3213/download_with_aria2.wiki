@@ -1,11 +1,16 @@
 ## First of all
-- Download `aria2c` from [aria2 repository](https://github.com/aria2/aria2/releases/latest)
-- Run `aria2c` with parameters [document](https://aria2.github.io/manual/en/html/aria2c.html#rpc-options)
+- Download `aria2c` from [aria2 repository](/aria2/aria2/releases/latest)
+- Run `aria2c` with parameters [document](//aria2.github.io/manual/en/html/aria2c.html#rpc-options)
     - `--enable-rpc=true` **required**
     - `--rpc-allow-origin-all=true`
     - `--rpc-listen-all=true`
     - `--rpc-secret=${YOUR TOKEN}`
-- Install the [extension](https://github.com/jc3213/download_with_aria2#readme) for your browser
+- Install the [extension](jc3213/download_with_aria2#readme) for your browser
+
+## Shortcuts
+- [Activate this extension](/jc3213/download_with_aria2/wiki/WebManager): `Alt+2`
+- [Change extension options](/jc3213/download_with_aria2/wiki/Otions): `Alt+Shift+A`
+- [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload): `Alt+Shift+2`
 
 ## Running status indicator
 - **Manifest V2**
