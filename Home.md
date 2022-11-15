@@ -1,3 +1,11 @@
+## First of all
+- Download `aria2c` from [aria2 repository](https://github.com/aria2/aria2/releases/latest)
+- Run `aria2c` with parameters [document](https://aria2.github.io/manual/en/html/aria2c.html#rpc-options)
+    - `--enable-rpc=true` **required**
+    - `--rpc-allow-origin-all=true`
+    - `--rpc-listen-all=true`
+    - `--rpc-secret=${YOUR TOKEN}`
+
 ## Running status indicator
 - **Manifest V2**
     - Idle: **Empty**
