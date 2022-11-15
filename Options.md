@@ -4,10 +4,11 @@
 - `Ctrl+Y`: trigger `Redo` button
 
 ## Extension Options
-
+- `ToBeUpdated`
 
 
 
 
 
 ## JSON-RPC Options
+- `ToBeUpdated`
