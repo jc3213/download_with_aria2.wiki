@@ -16,7 +16,8 @@
    - Tasks those status are `complete`, `removed`, and `error`
 
 ## Task session
-- Task Name: Name of the download task
+- Task Name
+    - Name of the download task
 - `ToBeUpdated`
 
 ## Task manage
