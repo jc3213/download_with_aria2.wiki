@@ -5,7 +5,7 @@
     - `--rpc-allow-origin-all=true`
     - `--rpc-listen-all=true`
     - `--rpc-secret=${YOUR TOKEN}`
-- Install the [extension](/jc3213/download_with_aria2#readme) for your browser
+- [Download the extension](/jc3213/download_with_aria2#download-the-extension) for your browser
 
 ## Keyboard shortcuts
 - **Chromium**
