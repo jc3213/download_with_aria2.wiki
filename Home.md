@@ -8,8 +8,12 @@
 - Install the [extension](jc3213/download_with_aria2#readme) for your browser
 
 ## Keyboard shortcuts
-- Chromium: Open `chrome://extensions/shortcuts/`
-- Firefox: Open `about:addons`, click `⚙️`, and then choose `Manage Extension Shortcuts`
+- **Chromium**
+    - Open `chrome://extensions/shortcuts/`
+- **Firefox**
+    - Open `about:addons`
+    - Click `⚙️`
+    - Choose `Manage Extension Shortcuts`
 - [Active the extension](/jc3213/download_with_aria2/wiki/TaskManager)
     - Default: `Alt+2`
 - [Change extension options](/jc3213/download_with_aria2/wiki/Options)
