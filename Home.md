@@ -7,7 +7,7 @@
     - `--rpc-secret=${YOUR TOKEN}`
 - Install the [extension](jc3213/download_with_aria2#readme) for your browser
 
-## Keyboard shortcut
+## Keyboard shortcuts
 - Chromium: Open `chrome://extensions/shortcuts/`
 - Firefox: Open `about:addons`, click `⚙️`, and then choose `Manage Extension Shortcuts`
 - [Active the extension](/jc3213/download_with_aria2/wiki/TaskManager)
@@ -23,8 +23,7 @@
     - Active: Light Blue **Number**
     - Error: Red **E**
 - **Manifest V3**
-    - Active: Blue **R**
-    - Error: Red **E**
+    - Error: <span style="color:#c33;">E</span>
 
 ## Notification events
 - Event: `When Downloads Start`
