@@ -3,13 +3,13 @@
 - `Ctrl+Enter`: trigger `Submit` button
 
 ## Full Window
-
+- `ToBeUpdated`
 - Parse downloads from `.json`, `.metalink`, `.meta4` file content
 - Upload `.torrent`, `.json`, `.metalink`, and `.meta4` files [**Chromium Only**]
+- `ToBeUpdated`
 
 ## Slim Window
-
-- Adjust new download options
+- `ToBeUpdated`
 
 ## JSON Syntax 
 - `url`: `string`
