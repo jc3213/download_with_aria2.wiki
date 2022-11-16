@@ -28,7 +28,7 @@
     - Upload `.torrent`, `.json`, `.metalink`, and `.meta4` files
 - **Options**
     - Toggle to **Mixed Full** mode
-    - Extend countdown with 60 seconds (**30 → 90**, **22 → 82**)
+    - Extend countdown with 90 seconds (**30 → 120**, **12 → 102**)
     - *Only available in **Slim** mode*
 
 ## JSON syntax 
