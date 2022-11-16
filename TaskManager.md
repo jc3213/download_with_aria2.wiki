@@ -50,18 +50,21 @@
     - `🔖`: add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
 - `Download Sections` [**Only available for normal downloads**]
 - `Section Size` [**Only available for normal downloads**]
+- `Seeding Ratio` [**Only available for bit-torrent downloads**]
+- `Seeding Time` [**Only available for bit-torrent downloads**]
+- `Remove Unselected Files` [**Only available for bit-torrent downloads**]
 
 #### Task files
 - File index
-    - Click to select/unselect files
+    - Click to select/unselect file
     - Selected: Blue
     - Unselected: Red
-    - Click `Save` button to save file changes
+    - Click `Save` button to change seleted files
 - File name
 - File size
 - Complete ratio
 
-#### Task uris
+#### Task uris [**Only available for normal downloads**]
 - New download uri for http/ftp downloads
 - `🔖`
     - Click to add the uri to the download
