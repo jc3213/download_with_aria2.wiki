@@ -3,12 +3,18 @@
 - `Ctrl+Z`: trigger `Undo` button
 - `Ctrl+Y`: trigger `Redo` button
 
-## Extension Options
-- `ToBeUpdated`
+## Extension options
+
+#### Basic
 
 
-
+#### Advanced
 
 
 ## JSON-RPC Options
-- `ToBeUpdated`
+
+#### HTTP/FTP
+
+#### BitTorrent
+
+#### Advanced
