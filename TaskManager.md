@@ -19,8 +19,14 @@
 
 #### Task session
 - Task name
-    - Name of the download task
-- `ToBeUpdated`
+- `🖥️` Downloaded size
+- `⏲️` Estimated time
+- `📦` Total file size
+- `📶️` Connections
+    - Normal: connections to server
+    - Bit-torrent: connections to peers (connections to seeds)
+- `⏬` Download speed
+- `⏫` Upload speed [**Not available for normal download**]
 
 ## Task details
 
@@ -29,11 +35,33 @@
 - Click to return [main window](/jc3213/download_with_aria2/wiki/TaskManager#main-window)
 
 #### Task information
+- `🖥️` Downloaded size
+- `🛰️` Complete ratio
+- `📦` Total file size
 
 #### Task bandwith
+- Download Speed
+    - Click to limit maximum speed
+- Upload Speed
+    - Click to limit maximum speed [**Not available for normal download**]
 
 #### Task files
-- Change selected files for bittorrent downloads
+- File index
+    - Click to select/unselect files
+    - Selected: Blue
+    - Unselected: Red
+    - Click `Save` button to save file changes
+- File name
+- File size
+- Complete ratio
 
 #### Task uris
-- Add or remove download uris for http/ftp downloads
+- New download uri for http/ftp downloads
+- `🔖`
+    - Click to add the uri to the download
+- Download uri
+    - Uri used for downloading
+- Used
+    - Live connections to the uri
+- Waiting
+    - Suspended connections to the uri
