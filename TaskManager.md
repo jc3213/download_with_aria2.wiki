@@ -18,7 +18,7 @@
    - Tasks those status are `complete`, `removed`, and `error`
 
 #### Task session
-- Task name
+- **Task name**
 - `🖥️` Downloaded size
 - `⏲️` Estimated time
 - `📦` Total file size
@@ -26,12 +26,13 @@
     - Normal: connections to server
     - Bit-torrent: connections to peers (connections to seeds)
 - `⏬` Download speed
-- `⏫` Upload speed [**Not available for normal download**]
+- `⏫` Upload speed
+    - [**Not available for normal download**]
 
 ## Task details
 
 #### Task name
-- Task name
+- **Task name**
 - Click to return [main window](/jc3213/download_with_aria2/wiki/TaskManager#main-window)
 
 #### Task information
@@ -40,19 +41,25 @@
 - `📦` Total file size
 
 #### Task bandwith
-- Download Speed
+- **Download Speed**
     - Click to limit maximum speed
-- Upload Speed
-    - Click to limit maximum speed [**Not available for normal download**]
+- **Upload Speed**
+    - Click to limit maximum speed
+    - [**Not available for normal download**]
 
 #### Task options
-- `Proxy Server`
+- **Proxy Server**
     - `🔖`: add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
-- `Download Sections` [**Only available for normal downloads**]
-- `Section Size` [**Only available for normal downloads**]
-- `Seeding Ratio` [**Only available for bit-torrent downloads**]
-- `Seeding Time` [**Only available for bit-torrent downloads**]
-- `Remove Unselected Files` [**Only available for bit-torrent downloads**]
+- **Download Sections**
+    - [**Only available for normal downloads**]
+- **Section Size**
+    - [**Only available for normal downloads**]
+- **Seeding Ratio**
+    - [**Only available for bit-torrent downloads**]
+- **Seeding Time**
+    - [**Only available for bit-torrent downloads**]
+- **Remove Unselected Files**
+    - [**Only available for bit-torrent downloads**]
 
 #### Task files
 - File index
@@ -64,10 +71,10 @@
 - File size
 - Complete ratio
 
-#### Task uris [**Only available for normal downloads**]
-- New download uri for http/ftp downloads
-- `🔖`
-    - Click to add the uri to the download
+#### Task uris
+- [**Only available for normal downloads**]
+- New download uri
+- `🔖`: Click to add the uri to the download
 - Download uri
     - Uri used for downloading
 - Used
