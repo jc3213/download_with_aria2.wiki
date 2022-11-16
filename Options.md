@@ -11,6 +11,7 @@
     - `⚙️`: switch to [JSON-RPC Options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
 - `Secret Token`
     - Reference: `--rpc-secret=${YOUR TOKEN}`
+    - `👁️`: show the `Secret Token`
 - `Refresh Interval`
     - The frequency that [task manager](/jc3213/download_with_aria2/wiki/TaskManager) update download sessions
 - `Download Directory`
@@ -33,8 +34,14 @@
     - What to do when download completes
 
 #### Advanced
-- `Proxy Server` will be load if you press the `🔖` button
-- `Use Proxy` → `Switch` uses [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
+- `User Agent`
+- `Proxy Server`
+    - The proxy server that will be added to downloads based on `Use Proxy Server`
+- `Use Proxy Server`
+    - `Never`: never add proxy server to new downloads
+    - `Switch`: use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) for new downloads
+    - `Always`: always add proxy server to new downloads
+
 - `Inlucde Domains` and `Exclude Domains` use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 
