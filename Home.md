@@ -32,13 +32,11 @@
 
 ## Proxy server for download
 - Protocol: `http` or `https`
-- `Proxy Server` will be load if you press the `🔖` button
-- `Use Proxy` → `Switch` uses [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Capture browser downloads
 - Switchable APIs  [**Firefox Only**]
     - `downloads API` [**Default**]
     - `webRequest API` [**MIME type "application/\*" only**]
-- `File Size` [**MB**]
-- `File Extensions`
-- `Inlucde Domains` and `Exclude Domains` use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
+- `File size` [**MB**]
+- `File extensions`
+- `File host domain`
