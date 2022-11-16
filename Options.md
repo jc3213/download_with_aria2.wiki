@@ -18,9 +18,9 @@
     - `Default`: follow [aria2c options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
     - `Custom`: Save files into any directory that you'd preferred
     - `Browser`: Save files into the directory where the browser saves
-        - Only available in Firefox
         - Only available when `Capture Browser downloads` is not `Never`
         - Only available when `Capture API` is set to `downloads API`
+        - *Firefox only*
 - **Forward Request Header**
     - Triggers when `Context Menu` and `Capture Browser Downloads`
 - **Display Download Prompt**
@@ -46,10 +46,11 @@
     - `Switch`: use rules to capture downloads
     - `Always`: always capture browser downloads
         - Priority: `3`
-- **Capture API** [*Firefox only*]
+- **Capture API**
     - `downloads API`
     - `webRequest API`
         - Only MIME Type `Application/*` will be captured
+    - *Firefox only*
 - **File Size**
     - Priority: `6`
 - **Include File Extensions**
@@ -72,17 +73,17 @@
 - **Section Size**
 
 #### BitTorrent
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
+- **Listening Port**
+- **Max Peers**
+- **Auto Parse Torrent**
+- **Remove Unselected Files**
+- **Seeding Ratio**
+- **Seeding Time**
 
 #### Advanced
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
+- **Download Directory**
+- **Disk Cache**
+- **Max Concurrent Downloads**
+- **Max connections per Server**
+- **Global Download Speec**
+- **Global Upload Speed**
