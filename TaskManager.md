@@ -45,6 +45,12 @@
 - Upload Speed
     - Click to limit maximum speed [**Not available for normal download**]
 
+#### Task options
+- `Proxy Server`
+    - `🔖`: add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
+- `Download Sections` [**Only available for normal downloads**]
+- `Section Size` [**Only available for normal downloads**]
+
 #### Task files
 - File index
     - Click to select/unselect files
