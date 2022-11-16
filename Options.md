@@ -11,7 +11,7 @@
     - `⚙️`: switch to [JSON-RPC Options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
 - `Secret Token`
     - Reference: `--rpc-secret=${YOUR TOKEN}`
-    - `👁️`: show the `Secret Token`
+    - `👁️`: show the `Secret Token` if hold down
 - `Refresh Interval`
     - The frequency that [task manager](/jc3213/download_with_aria2/wiki/TaskManager) update download sessions
 - `Download Directory`
@@ -41,9 +41,23 @@
     - `Never`: never add proxy server to new downloads
     - `Switch`: use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) for new downloads
     - `Always`: always add proxy server to new downloads
-
-- `Inlucde Domains` and `Exclude Domains` use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
-
+- `Capture Browser Downloads`
+    - `Never`: never capture browser downloads
+    - `Switch`: use rules to capture downloads
+    - `Always`: always capture browser downloads
+        - Priority: `3`
+- `File Size`
+    - Priority: `6`
+- `Include File Extensions
+    - Priority: `5`
+- `Inlucde Domains`
+    - Priority: `4`
+    - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to capture downloads
+- `Exclude File Extensions`
+    - Priority: `2`
+- `Exclude Domains`
+    - Priority: `1`
+    - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to skip downloads
 
 ## JSON-RPC Options
 
