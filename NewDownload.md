@@ -23,8 +23,13 @@
 
 ## Main menus
 - **Submit**
+    - Submit in 30 seconds in **Slim** mode
 - **Upload**
     - Upload `.torrent`, `.json`, `.metalink`, and `.meta4` files
+- **Options**
+    - Toggle to **Mixed Full** mode
+    - Extend countdown with 60 seconds (**30 → 90**, **22 → 82**)
+    - *Only available in **Slim** mode*
 
 ## JSON syntax 
 - `url`: `string`
