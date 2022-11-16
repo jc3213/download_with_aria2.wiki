@@ -23,12 +23,14 @@
 
 ## Running status indicator
 - Idle: **Empty**
-- Active: Light Blue **Number** [*Not supported in Manifest V3*]
+- Active: Light Blue **Number**
+    - [*Not supported in Manifest V3*]
 - Error: Red **E**
 
 ## Notification events
 - Event: `When Downloads Start`
-- Event: `When Downlods Complete` [*Not supported in Manifest V3*]
+- Event: `When Downlods Complete`
+    - [*Not supported in Manifest V3*]
 
 ## Proxy server for download
 - Protocol: `http` or `https`
