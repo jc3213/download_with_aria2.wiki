@@ -15,7 +15,7 @@
 - **Refresh Interval**
     - The frequency that [task manager](/jc3213/download_with_aria2/wiki/TaskManager) update download sessions
 - **Download Directory**
-    - `Default`: follow [aria2c options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
+    - `Default`: follow [aria2c options](/jc3213/download_with_aria2/wiki/Options#advanced-1)
     - `Custom`: Save files into any directory that you'd preferred
     - `Browser`: Save files into the directory where the browser saves
         - Only available when `Capture Browser downloads` is not `Never`
