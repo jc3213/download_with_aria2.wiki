@@ -46,6 +46,10 @@
     - `Switch`: use rules to capture downloads
     - `Always`: always capture browser downloads
         - Priority: `3`
+- **Capture API** [*Firefox only*]
+    - `downloads API`
+    - `webRequest API`
+        - Only MIME Type `Application/*` will be captured
 - **File Size**
     - Priority: `6`
 - **Include File Extensions**
