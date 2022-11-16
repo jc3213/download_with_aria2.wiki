@@ -6,6 +6,11 @@
 ## Extension options
 
 #### Basic
+- `JSON-RPC URI`
+    - Link of json-rpc
+    - `⚙️`: switch to [JSON-RPC Options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
+- `Secret Token`
+    - Reference: `--rpc-secret=${YOUR TOKEN}`
 
 
 #### Advanced
