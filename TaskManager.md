@@ -27,7 +27,7 @@
     - Bit-torrent: connections to peers (connections to seeds)
 - `⏬` Download speed
 - `⏫` Upload speed
-    - [**Not available for normal download**]
+    - *Not available for normal download*
 
 ## Task details
 
@@ -45,21 +45,21 @@
     - Click to limit maximum speed
 - **Upload Speed**
     - Click to limit maximum speed
-    - [**Not available for normal download**]
+    - *Not available for normal download*
 
 #### Task options
 - **Proxy Server**
     - `🔖`: add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
 - **Download Sections**
-    - [**Only available for normal downloads**]
+    - *Only available for normal downloads*
 - **Section Size**
-    - [**Only available for normal downloads**]
+    - *Only available for normal downloads*
 - **Seeding Ratio**
-    - [**Only available for bit-torrent downloads**]
+    - *Only available for bit-torrent downloads*
 - **Seeding Time**
-    - [**Only available for bit-torrent downloads**]
+    - *Only available for bit-torrent downloads*
 - **Remove Unselected Files**
-    - [**Only available for bit-torrent downloads**]
+    - *Only available for bit-torrent downloads*
 
 #### Task files
 - File index
@@ -72,7 +72,6 @@
 - Complete ratio
 
 #### Task uris
-- [**Only available for normal downloads**]
 - New download uri
 - `🔖`: Click to add the uri to the download
 - Download uri
@@ -81,3 +80,4 @@
     - Live connections to the uri
 - Waiting
     - Suspended connections to the uri
+- *Only available for normal downloads*
