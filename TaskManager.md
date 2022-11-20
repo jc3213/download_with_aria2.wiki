@@ -80,7 +80,7 @@
 
 #### Task uris
 - New download uri
-- `🔖`: Click to add the uri to the download
+- `➕`: Click to add the uri to the download
 - Download uri
     - Uri used for downloading
 - Used
