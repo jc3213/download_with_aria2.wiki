@@ -7,7 +7,7 @@
 - Clear all **Stopped** task queue 
 
 #### Options button
-- Open [Options](https://github.com/jc3213/download_with_aria2/wiki/Options) window
+- Open [Options](/jc3213/download_with_aria2/wiki/Options) window
 
 #### Task queues
 - Active
@@ -29,9 +29,9 @@
 - `⏫` Upload speed
     - *Not available for normal download*
 - **Task menu**
-    - `❌`: Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
-    - `🔍`: Click to open [task details](##task-details) for the download
-    - `🌌`: Click to restart **removed**, or **error** downloads
+    - `❌` Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
+    - `🔍` Click to open [task details](##task-details) for the download
+    - `🌌` Click to restart **removed**, or **error** downloads
         - *Not available for bit-torrent download*
 - **Progress bar**
     - Click to pause/unpause download session
@@ -56,7 +56,7 @@
 
 #### Task options
 - **Proxy Server**
-    - `🔖`: add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
+    - `🔖` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
 - **Download Sections**
     - *Only available for normal downloads*
 - **Section Size**
@@ -79,12 +79,14 @@
 - Complete ratio
 
 #### Task uris
-- New download uri
-- `➕`: Click to add the uri to the download
-- Download uri
-    - Uri used for downloading
-- Used
-    - Live connections to the uri
-- Waiting
-    - Suspended connections to the uri
+- **New download uri**
+    - **New uri**
+    - `➕` Click to add the **new uri** to the download
+- **Download uris**
+    - Uri
+        - Uri used for downloading
+    - Used
+        - Live connections to the uri
+    - Waiting
+        - Suspended connections to the uri
 - *Only available for normal downloads*
