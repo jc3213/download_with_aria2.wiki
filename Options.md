@@ -8,10 +8,10 @@
 #### Basic
 - **JSON-RPC URI**
     - The link of aria2c json-rpc server
-    - `⚙️`: switch to [JSON-RPC Options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
+    - `⚙️` switch to [JSON-RPC Options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
 - **Secret Token**
     - Reference: `--rpc-secret=${YOUR TOKEN}`
-    - `👁️`: show the `Secret Token` if hold down
+    - `👁️` show the `Secret Token` if hold down
 - **Refresh Interval**
     - The frequency that [task manager](/jc3213/download_with_aria2/wiki/TaskManager) update download sessions
 - **Download Directory**
