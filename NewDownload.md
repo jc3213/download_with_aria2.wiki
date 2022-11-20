@@ -25,7 +25,9 @@
 - **Submit**
     - Submit in 30 seconds in **Slim** mode
 - **Upload**
-    - Upload `.torrent`, `.json`, `.metalink`, and `.meta4` files
+    - BitTorrent: `.torrent` files
+    - Metalink: `.metalink`, and `.meta4` files
+    - JSON: `.json` files [syntax](#json-syntax)
 - **Options**
     - Toggle to **Mixed Full** mode
     - Extend countdown with 90 seconds (**30 → 120**, **12 → 102**)
