@@ -28,6 +28,13 @@
 - `⏬` Download speed
 - `⏫` Upload speed
     - *Not available for normal download*
+- **Task menu**
+    - `❌`: Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
+    - `🔍`: Click to open [task details](##task-details) for the download
+    - `🌌`: Click to restart **removed**, or **error** downloads
+        - *Not available for bit-torrent download*
+- **Progress bar**
+    - Click to pause/unpause download session
 
 ## Task details
 
