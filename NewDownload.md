@@ -32,5 +32,5 @@
     - *Only available in **Slim** mode*
 
 ## JSON syntax 
-- `url`: `string`
-- `options`: `object` [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+- **url**: `string`
+- **options**: `object` [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
