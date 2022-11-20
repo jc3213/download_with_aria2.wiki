@@ -16,7 +16,7 @@
 - **Download Directory**
 - **User Agent**
 - **Proxy Server**
-    - `🔖`: add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
+    - `🔖` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
 - **Download Sections**
 - **Section Size**
 - **Max Connections per Server**
@@ -26,7 +26,7 @@
 - **Submit**
     - Submit in 30 seconds in **Slim** mode
 - **Upload**
-    - BitTorrent: `.torrent` files
+    - Bit-torrent: `.torrent` files
     - Metalink: `.metalink`, and `.meta4` files
     - JSON: `.json` files [syntax](#json-syntax)
 - **Options**
@@ -36,4 +36,4 @@
 
 ## JSON syntax 
 - **url**: `string`
-- **options**: `object` [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+- **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
