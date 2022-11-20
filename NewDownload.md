@@ -5,10 +5,11 @@
 ## Download information
 - **Referer**
 - **Download Urls**
+    - `Entries`
 - **Download Method**
-    - `URI`: 
-    - `JSON`: 
-    - `Metalink`: 
+    - `URI`: Search *`Entries`* for URLs
+    - `JSON`: Parse *`Entries`* as JSON file
+    - `Metalink`: Parse *`Entries`* as metalink file
     - *Only avaiable in **Full** mode*
 - **File Name**
     - *Only available in **Slim** mode*
