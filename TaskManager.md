@@ -24,7 +24,7 @@
 - `📦` Total file size
 - `📶️` Connections
     - Normal: connections to server
-    - Bit-torrent: connections to peers (connections to seeds)
+    - Bit-torrent: connections to seeds (connections to peers)
 - `⏬` Download speed
 - `⏫` Upload speed
     - *Not available for normal download*
