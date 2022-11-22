@@ -10,11 +10,11 @@
 - Open [Options](/jc3213/download_with_aria2/wiki/Options) window
 
 #### Task queues
-- Active
+- **Active**
    - Tasks those status are `active`
-- Waiting
+- **Waiting**
    - Tasks those status are `waiting`, and `paused`
-- Stopped
+- **Stopped**
    - Tasks those status are `complete`, `removed`, and `error`
 
 #### Task session
