@@ -43,6 +43,7 @@
     - `Always`: always add proxy server to new downloads
 - **Capture Browser Downloads**
     - `Never`: never capture browser downloads
+        - Priority: `0`
     - `Switch`: use rules to capture downloads
     - `Always`: always capture browser downloads
         - Priority: `3`
