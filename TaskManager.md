@@ -1,15 +1,16 @@
-## Main window
+## Top tools
+- **Active**
+    - Filter all `active` [sessions](https://github.com/jc3213/download_with_aria2/wiki/TaskManager/#task-session)
+- **Waiting**
+    - Filter all `waiting`, and `paused` [sessions](https://github.com/jc3213/download_with_aria2/wiki/TaskManager/#task-session)
+- **Stopped**
+    - Filter all `complete`, `removed`, and `error` [sessions](https://github.com/jc3213/download_with_aria2/wiki/TaskManager/#task-session)
+- **New**
+    - Open [New Download](/jc3213/download_with_aria2/wiki/NewDownload) window
+- **Purge**
+    - Clear **Stopped** queue
 
-#### New button
-- Open [New Download](/jc3213/download_with_aria2/wiki/NewDownload) window
-
-#### Purge button
-- Clear all **Stopped** task queue 
-
-#### Options button
-- Open [Options](/jc3213/download_with_aria2/wiki/Options) window
-
-#### Task queues
+## Task queues
 - **Active**
    - Tasks those status are `active`
 - **Waiting**
@@ -17,7 +18,15 @@
 - **Stopped**
    - Tasks those status are `complete`, `removed`, and `error`
 
-#### Task session
+## Bottom Tools
+- Download
+    - Current global download speed
+- Upload
+    - Current global upload speed
+- **Options**
+    - Open [options](/jc3213/download_with_aria2/wiki/Options) window
+
+## Task session
 - **Task name**
 - `🖥️` Downloaded size
 - `⏲️` Estimated time
@@ -30,31 +39,18 @@
     - *Not available for normal download*
 - **Task menu**
     - `❌` Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
-    - `🔍` Click to open [task details](##task-details) for the download
+    - `🔍` Click to open [task details](##task-options) for the download
     - `🌌` Click to restart **removed**, or **error** downloads
         - *Not available for bit-torrent download*
 - **Progress bar**
     - Click to pause/unpause download session
 
-## Task details
-
-#### Task name
-- **Task name**
-- Click to return [main window](/jc3213/download_with_aria2/wiki/TaskManager#main-window)
-
-#### Task information
-- `🖥️` Downloaded size
-- `🛰️` Complete ratio
-- `📦` Total file size
-
-#### Task bandwith
-- **Download Speed**
-    - Click to limit maximum speed
-- **Upload Speed**
-    - Click to limit maximum speed
+#### Task Options
+- **Max Download Speed**
+    - Limit maximum speed
+- **Max Upload Speed**
+    - Limit maximum speed
     - *Not available for normal download*
-
-#### Task options
 - **Proxy Server**
     - `🔖` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
 - **Download Sections**
