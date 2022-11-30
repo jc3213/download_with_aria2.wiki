@@ -18,7 +18,7 @@
 - **Stopped**
    - Tasks those status are `complete`, `removed`, and `error`
 
-## Bottom Tools
+## Bottom tools
 - Download
     - Current global download speed
 - Upload
