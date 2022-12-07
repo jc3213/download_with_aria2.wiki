@@ -14,7 +14,7 @@
     - Open `about:addons`
     - Click `⚙️`
     - Choose `Manage Extension Shortcuts`
-- [Active the extension](/jc3213/download_with_aria2/wiki/TaskManager)
+- [Activate the extension](/jc3213/download_with_aria2/wiki/TaskManager)
     - Default: `Alt+2`
 - [Open extension options](/jc3213/download_with_aria2/wiki/Options)
     - Default: `Alt+Shift+A`
