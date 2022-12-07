@@ -16,7 +16,7 @@
     - Choose `Manage Extension Shortcuts`
 - [Active the extension](/jc3213/download_with_aria2/wiki/TaskManager)
     - Default: `Alt+2`
-- [Change extension options](/jc3213/download_with_aria2/wiki/Options)
+- [Open extension options](/jc3213/download_with_aria2/wiki/Options)
     - Default: `Alt+Shift+A`
 - [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload)
     - Defalut: `Alt+Shift+2`
