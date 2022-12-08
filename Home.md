@@ -15,11 +15,11 @@
     - Click `⚙️`
     - Choose `Manage Extension Shortcuts`
 - [Activate the extension](/jc3213/download_with_aria2/wiki/TaskManager)
-    - Default: `Alt+2`
+    - Default: `Alt`+`2`
 - [Open extension options](/jc3213/download_with_aria2/wiki/Options)
-    - Default: `Alt+Shift+A`
+    - Default: `Alt`+`Shif`t+`A`
 - [Open new download window](/jc3213/download_with_aria2/wiki/NewDownload)
-    - Defalut: `Alt+Shift+2`
+    - Defalut: `Alt`+`Shif`t+`2`
 
 ## Running status indicator
 - Idle: **Empty**
