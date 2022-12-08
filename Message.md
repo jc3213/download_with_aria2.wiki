@@ -14,9 +14,9 @@
     - `download`
 - message
     - **required**
-    - url: string
-    - options: object
-    - json: object or array of object
+    - `url`: string
+    - `options`: object
+    - `json`: object or array of object
     - [JSON syntax](#json-syntax)
 
 ## JSON syntax 
