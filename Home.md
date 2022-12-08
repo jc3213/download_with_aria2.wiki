@@ -39,3 +39,9 @@
 - File size
 - File extensions
 - File host domain
+
+## Content and message
+- **Content script** run at `document-idle`
+- Send message
+- Receive message
+- Read [Wiki:Message](message)
