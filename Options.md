@@ -65,7 +65,7 @@
     - Priority: `1`
     - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to skip downloads
 
-## JSON-RPC Options
+## JSON-RPC options
 
 #### HTTP/FTP
 - **Max Retries**
