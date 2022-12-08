@@ -1,16 +1,14 @@
 ## Keyboard shortcuts
-- `Alt+S`: trigger `Submit` button
-- `Ctrl+Enter`: trigger `Submit` button
+- `Alt`+`S`: trigger `Submit` button
+- `Ctrl`+`Enter`: trigger `Submit` button
 
 ## Download information
 - **Referer**
 - **Download Urls**
-    - `Entries`
-- **Download Method**
-    - `URI`: Search *`Entries`* for URLs
-    - `JSON`: Parse *`Entries`* as JSON file
-    - `Metalink`: Parse *`Entries`* as metalink file
-    - *Only avaiable in **Full** mode*
+    - Multiple valid Urls
+        - Use ` ` key or `Return` key to split
+    - String follow JSON specifications
+        - [JSON syntax](/jc3213/download_with_aria2/wiki/Message#json-syntax)
 - **File Name**
     - *Only available in **Slim** mode*
 - **Download Directory**
@@ -28,12 +26,7 @@
 - **Upload**
     - Bit-torrent: `.torrent` files
     - Metalink: `.metalink`, and `.meta4` files
-    - JSON: `.json` files [syntax](#json-syntax)
 - **Options**
     - Toggle to **Mixed Full** mode
     - Extend countdown with 90 seconds (**30 → 120**, **12 → 102**)
     - *Only available in **Slim** mode*
-
-## JSON syntax 
-- **url**: `string`
-- **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
