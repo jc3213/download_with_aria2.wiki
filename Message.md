@@ -1,7 +1,4 @@
-## About
-
-
-## When loaded
+## When page loaded
 - Post message
     - { extension_name: "Download With Aria2" }
 - Receive message
@@ -21,7 +18,6 @@
     - options: object
     - json: object or array of object
     - [JSON syntax](#json-syntax)
-
 
 ## JSON syntax 
 - **url**: `string`
