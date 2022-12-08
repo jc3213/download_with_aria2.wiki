@@ -6,7 +6,7 @@
 - **Referer**
 - **Download Urls**
     - Multiple valid Urls
-        - Use ` ` key or `Return` key to split
+        - Use `Space` key or `Return` key to split
     - String follow JSON specifications
         - [JSON syntax](/jc3213/download_with_aria2/wiki/Message#json-syntax)
 - **File Name**
