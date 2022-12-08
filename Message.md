@@ -2,12 +2,12 @@
 - **document idle**
 - [Reference](https://developer.chrome.com/docs/extensions/mv3/content_scripts/#run_time)
 
-## When page loaded
-- Post message
-    - { extension_name: "Download With Aria2" }
-- Receive message
-    - { aria2c, type, message }
-    - [Message syntax](#message-syntax)
+## Post message
+- { extension_name: "Download With Aria2" }
+
+## Receive message
+- { aria2c, type, message }
+- [Message syntax](#message-syntax)
 
 ## Message syntax
 - aria2c
