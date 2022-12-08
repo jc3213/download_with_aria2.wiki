@@ -7,7 +7,7 @@
 - **Download Urls**
     - String contains multiple valid Urls
         - Use `Space` key or `Return` key to split
-    - String follow JSON specifications
+    - String follows JSON specifications
         - [JSON syntax](/jc3213/download_with_aria2/wiki/Message#json-syntax)
 - **File Name**
     - *Only available in **Slim** mode*
