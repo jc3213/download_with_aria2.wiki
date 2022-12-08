@@ -1,3 +1,7 @@
+## Run time
+- **document idle**
+- [Reference](https://developer.chrome.com/docs/extensions/mv3/content_scripts/#run_time)
+
 ## When page loaded
 - Post message
     - { extension_name: "Download With Aria2" }
