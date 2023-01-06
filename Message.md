@@ -9,6 +9,26 @@
 - { aria2c, type, message }
 - [Message syntax](#message-syntax)
 
+## Code Sample
+```javascript
+var aria2c;
+
+addEventListener('message', function (event) {
+    var {extension_name} = event.data;
+    if (extension_name === 'Download With Aria2') {
+        aria2c = extension_name;
+    }
+});
+
+function aria2url(url, options) {
+    postMessage({aria2c, type: download, message: {url, options} })
+}
+
+function aria2json(json, options) {
+    postMessage({aria2c, type: download, message: {json, options} })
+}
+```
+
 ## Message syntax
 - aria2c
     - **required**
