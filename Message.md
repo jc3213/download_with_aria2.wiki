@@ -38,11 +38,11 @@ function aria2_json(json, options) {
     - `download`
 - message
     - **required**
-    - `url`: string
+    - `url`: string, or array of strings
     - `options`: object
-    - `json`: object, or array of object
+    - `json`: object, or array of objects
     - [JSON syntax](#json-syntax)
 
 ## JSON syntax 
-- **url**: `string`
+- **url**: `string`, or array of `string`s
 - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
