@@ -44,5 +44,5 @@ function aria2_json(json, options) {
     - [JSON syntax](#json-syntax)
 
 ## JSON syntax 
-- **url**: `string`, or array of `string`s
+- **url**: `string`
 - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
