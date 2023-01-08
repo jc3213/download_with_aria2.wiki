@@ -21,11 +21,11 @@ window.addEventListener('message', function (event) {
 });
 
 function aria2_url(url, options) {
-    postMessage({aria2c, type: download, message: {url, options} })
+    postMessage({aria2c, type: 'download', message: {url, options} })
 }
 
 function aria2_json(json, options) {
-    postMessage({aria2c, type: download, message: {json, options} })
+    postMessage({aria2c, type: 'download', message: {json, options} })
 }
 ```
 
