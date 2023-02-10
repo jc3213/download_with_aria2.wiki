@@ -6,8 +6,8 @@
 - { extension_name: "Download With Aria2" }
 
 ## Receive message
-- { aria2c, type, message }
-- [Message syntax](#message-syntax)
+- { aria2c, download }
+- [Message syntax](#Message-syntax)
 
 ## Code Sample
 ```javascript
@@ -21,11 +21,11 @@ window.addEventListener('message', function (event) {
 });
 
 function aria2_url(url, options) {
-    postMessage({aria2c, type: 'download', message: {url, options} })
+    postMessage({aria2c, download: {url, options} })
 }
 
 function aria2_json(json, options) {
-    postMessage({aria2c, type: 'download', message: {json, options} })
+    postMessage({aria2c, download: {json, options} })
 }
 ```
 
@@ -33,10 +33,7 @@ function aria2_json(json, options) {
 - aria2c
     - **required**
     - `Download With Aria2`
-- type
-    - **required**
-    - `download`
-- message
+- download
     - **required**
     - `url`: string, or array of strings
     - `options`: object
