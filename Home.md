@@ -45,3 +45,7 @@
 - Send message
 - Receive message
 - Read [Wiki:Message](message)
+
+## Alternative Manager
+- [Aria2 WebUI](https://ziahamza.github.io/webui-aria2/)
+- [AriaNG](https://aria2ng.github.io/)
