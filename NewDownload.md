@@ -10,7 +10,7 @@
     - String follows JSON specifications
         - [JSON syntax](/jc3213/download_with_aria2/wiki/Message#json-syntax)
 - **File Name**
-    - *Only available in **Slim** mode*
+    - Will be disabled if **Download Urls** is JSON
 - **Download Directory**
 - **User Agent**
 - **Proxy Server**
