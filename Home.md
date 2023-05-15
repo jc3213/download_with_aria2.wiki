@@ -28,8 +28,8 @@
 - *Not supported in Manifest V3*
 
 ## Notification events
-- Event: `When Downloads Start`
-- Event: `When Downlods Complete`
+- Event: `When Download Start`
+- Event: `When Download Complete`
     - *Not supported in Manifest V3*
 
 ## Proxy server for download
