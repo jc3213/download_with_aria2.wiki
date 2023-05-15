@@ -45,11 +45,11 @@
         - Only available when `Capture Web Request` is disabled
 
 #### User Agent
-- Input field
+- `Input field`
     - Override user agent for all aria2c downloads added by this extension
 
 #### Proxy Server
-- Input field
+- `Input field`
     - The proxy server that will be added to downloads based on `Use Proxy Server`
 - **Use Proxy Server**
     - Use proxy server for download that matches `Auto Proxy Domains`
