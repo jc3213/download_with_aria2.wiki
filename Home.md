@@ -24,8 +24,8 @@
 ## Running status indicator
 - Idle: **Empty**
 - Active: Light Blue **Number**
-    - *Not supported in Manifest V3*
 - Error: Red **E**
+- *Not supported in Manifest V3*
 
 ## Notification events
 - Event: `When Downloads Start`
