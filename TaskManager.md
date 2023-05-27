@@ -40,7 +40,7 @@
 - **Task menu**
     - `❌` Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
     - `🔍` Click to open [task details](#task-options) for the download
-    - `🌌` Click to restart **removed**, or **error** downloads
+    - `♻️` Click to restart **removed**, or **error** downloads
         - *Not available for bit-torrent download*
 - **Progress bar**
     - Click to pause/unpause download session
