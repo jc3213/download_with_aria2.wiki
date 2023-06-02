@@ -68,7 +68,6 @@
 - File index
     - Click to select/unselect file
     - Selected: Blue
-    - Unselected: Red
     - Click `Save` button to change seleted files
 - File name
 - File size
