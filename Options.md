@@ -24,6 +24,7 @@
     - What to do when download starts
 - **When Download Complete**
     - What to do when download completes
+    - *Not available in Manifest V3*
 
 #### Advanced
 - **Forward Request Header**
