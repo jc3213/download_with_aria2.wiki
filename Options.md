@@ -106,5 +106,5 @@
 - **Disk Cache**
 - **Max Concurrent Downloads**
 - **Max connections per Server**
-- **Global Download Speec**
+- **Global Download Speed**
 - **Global Upload Speed**
