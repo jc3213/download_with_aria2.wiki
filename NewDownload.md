@@ -26,6 +26,7 @@
 - **Upload**
     - Bit-torrent: `.torrent` files
     - Metalink: `.metalink`, and `.meta4` files
+    - *Only available in **Full** mode*
 - **Options**
     - Toggle to **Mixed Full** mode
     - Extend countdown with 90 seconds (**30 → 120**, **12 → 102**)
