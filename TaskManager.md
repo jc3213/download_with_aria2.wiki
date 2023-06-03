@@ -28,12 +28,18 @@
 - Error Occured
 
 ## Task queues
-- **Active**
+- `Downloading`
    - Tasks those status are `active`
-- **Waiting**
-   - Tasks those status are `waiting`, and `paused`
-- **Stopped**
-   - Tasks those status are `complete`, `removed`, and `error`
+- `Wait in Queue`
+   - Tasks those status are `waiting`
+- `Download Paused`
+   - Tasks those status are `paused`
+- `Completed`
+   - Tasks those status are `complete`
+- `Download Stopped`
+   - Tasks those status are `removed`
+- `Error Occured`
+   - Tasks those status are `error`
 
 ## Task session
 - **Task name**
