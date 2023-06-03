@@ -1,14 +1,23 @@
-## Top tools
-- **Active**
-    - Filter all `active` [sessions](https://github.com/jc3213/download_with_aria2/wiki/TaskManager/#task-session)
-- **Waiting**
-    - Filter all `waiting`, and `paused` [sessions](https://github.com/jc3213/download_with_aria2/wiki/TaskManager/#task-session)
-- **Stopped**
-    - Filter all `complete`, `removed`, and `error` [sessions](https://github.com/jc3213/download_with_aria2/wiki/TaskManager/#task-session)
-- **New**
-    - Open [New Download](/jc3213/download_with_aria2/wiki/NewDownload) window
+## Main menu
+- **Queue**
+    - Open [Queue Filter](#queue-filter)
 - **Purge**
     - Clear **Stopped** queue
+- Running Status
+    - **Active**
+        - Concurrent `active` task numbers
+    - **Waiting**
+        - All `waiting`, and `paused` task numbers
+    - **Stopped**
+        - All `complete`, `removed`, and `error` task numbers
+    - **DL Speed**
+        - Current global download speed
+    - **UL Speed**
+        - Current global upload speed
+- **New DL**
+    - Open [New Download](/jc3213/download_with_aria2/wiki/NewDownload) window
+- **Options**
+    - Open [options](/jc3213/download_with_aria2/wiki/Options) window
 
 ## Task queues
 - **Active**
@@ -17,14 +26,6 @@
    - Tasks those status are `waiting`, and `paused`
 - **Stopped**
    - Tasks those status are `complete`, `removed`, and `error`
-
-## Bottom tools
-- Download
-    - Current global download speed
-- Upload
-    - Current global upload speed
-- **Options**
-    - Open [options](/jc3213/download_with_aria2/wiki/Options) window
 
 ## Task session
 - **Task name**
