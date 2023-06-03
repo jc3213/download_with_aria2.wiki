@@ -40,6 +40,9 @@
 - File extensions
 - File host domain
 
+## Download all images
+- Open [detected images](/jc3213/download_with_aria2/wiki/DetectedImages) window
+
 ## Content and message
 - **Content script** run at `document-idle`
 - Send message
