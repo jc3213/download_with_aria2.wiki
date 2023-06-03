@@ -19,6 +19,14 @@
 - **Options**
     - Open [options](/jc3213/download_with_aria2/wiki/Options) window
 
+## Queue filter
+- Downloading
+- Wait in Queue
+- Download Paused
+- Completed
+- Download Stopped
+- Error Occured
+
 ## Task queues
 - **Active**
    - Tasks those status are `active`
