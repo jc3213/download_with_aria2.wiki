@@ -42,7 +42,7 @@
 - **Follow Browser Behavior**
     - *Firefox only*
     - Save files into the directory where the browser saves
-        - Only available when `Override Download Directory` is enabled
+        - Only available when `Override Download Directory` and `Enable Capture Downloads` are enabled
         - Only available when `Capture Web Request` is disabled
 
 #### User Agent
