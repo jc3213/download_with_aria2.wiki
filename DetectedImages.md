@@ -4,13 +4,12 @@
 
 ## Image preview
 - Click on images to select/unselect them
-- Click `Submit` button to start the download
-- Click `Options` button to change the download options
 
 ## Main menu
 - **Submit**
+    - Download all selected images
 - **Options**
-    - Open [options](#options)
+    - Open download [options](#options)
 
 #### Options
 - **Referer**
