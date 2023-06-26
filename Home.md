@@ -5,6 +5,9 @@
     - `--rpc-allow-origin-all=true`
     - `--rpc-listen-all=true`
     - `--rpc-secret=${YOUR TOKEN}`
+- **OR** you can download `aria2c.cmd`, `aria2c.conf`, and `aria2c.session` from https://github.com/jc3213/batchscript/tree/main/aria2c
+    - Save `aria2c.cmd`, `aria2c.conf`, and `aria2c.session` into **aria2c** folder
+    - Put `aria2c.exe` into **aria2c\bin** sub folder
 - Install **[Download with Aria2](/jc3213/download_with_aria2#download-the-extension)** for your browser
 
 ## Keyboard shortcuts
