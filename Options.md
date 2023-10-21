@@ -37,8 +37,8 @@
 - **Forward Request Headers**
     - Triggers when `Context Menu` and `Capture Browser Downloads`
 - **Exclude Domains**
-    - The exceptional rules for **Forward Request Headers**
-    - Only available when **Forward Request Headers** is enabled
+    - The exceptional rules for `Forward Request Headers`
+    - Only available when `Forward Request Headers` is enabled
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 #### Download Directory
@@ -48,18 +48,17 @@
 - **Follow Browser Behavior**
     - *Firefox only*
     - Save files into the directory where the browser saves
-        - Only available when **Use Download Directory** and **Enable Capture Downloads** are enabled
-        - Only available when **Capture Web Request** is disabled
+        - Only available when `Use Download Directory` and `Enable Capture Downloads` are enabled
+        - Only available when `Capture Web Request` is disabled
 - `Input field`
     - The preferred download directory for downloads created by this extension
-    - Only available when **Use Download Directory** is enabled
+    - Only available when `Use Download Directory` is enabled
 
 #### Proxy Server
 - **Always Use Proxy Server**
     - Always add proxy server to all new downloads
-    - This will disable **Include Domains**
 - `Input field`
-    - The preferred proxy server that will be added to downloads based on **Includes Domains** or **Always Use Proxy Server**
+    - The preferred proxy server that will be added to downloads based on `Includes Domains` or `Always Use Proxy Server`
 - **Include Domains**
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
@@ -69,29 +68,29 @@
     - Priority: `0`
 - **Always Capture Downloads**
     - Always capture browser downloads excepted exclude rules
-    - Only available when **Enable Capture Downloads** is enabled
+    - Only available when `Enable Capture Downloads` is enabled
     - Priority: `3`
 - **Capture Web Request**
     - *Firefox only*
-    - Only available when **Enable Capture Downloads** is enabled
-    - Observe downloads from `webRequest` API
+    - Only available when `Enable Capture Downloads` is enabled
+    - Observe downloads from `webRequest` API instead of `downloads` API
     - Only MIME Type `Application/*` will be captured
 - **File Size**
     - Priority: `6`
 - **Include File Extensions**
-    - Only available when **Enable Capture Downloads** is enabled
-    - Only available when **Always Capture Downloads** is disabled
+    - Only available when `Enable Capture Downloads` is enabled
+    - Only available when `Always Capture Downloads` is disabled
     - Priority: `5`
 - **Inlucde Domains**
-    - Only available when **Enable Capture Downloads** is enabled
-    - Only available when **Always Capture Downloads** is disabled
+    - Only available when `Enable Capture Downloads` is enabled
+    - Only available when `Always Capture Downloads` is disabled
     - Priority: `4`
     - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to capture downloads
 - **Exclude File Extensions**
-    - Only available when **Enable Capture Downloads** is enabled
+    - Only available when `Enable Capture Downloads` is enabled
     - Priority: `2`
 - **Exclude Domains**
-    - Only available when **Enable Capture Downloads** is enabled
+    - Only available when `Enable Capture Downloads` is enabled
     - Priority: `1`
     - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to skip downloads
 
