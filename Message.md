@@ -14,17 +14,11 @@
 var aria2c;
 
 window.addEventListener('message', function (event) {
-    var {extension_name} = event.data;
-    if (extension_name === 'Download With Aria2') {
-        aria2c = extension_name;
-    }
+    aria2c = event.data.extension_name;
 });
 
-function aria2_url(url, options) {
-    window.postMessage({aria2c, download: {url, options} })
-}
-
-function aria2_json(json, options) {
+function aria2Download(url, options = {}) {
+    var json = Array.isArray(url) ? url.map(l => ({url: l})) : typeof url === 'string' ? {url} : url;
     window.postMessage({aria2c, download: {json, options} })
 }
 ```
