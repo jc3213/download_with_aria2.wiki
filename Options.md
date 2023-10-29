@@ -19,6 +19,13 @@
 - **Refresh Interval**
     - The period that [task manager](/jc3213/download_with_aria2/wiki/TaskManager) will update the download informations
 
+#### Context Menus
+- **Enable Context Menus**
+- **Cascaded Context Menu**
+- **Download this link**
+- **Download this image**
+- **Download all images on this page**
+
 #### Notifications
 - **When Download Start**
     - What to do when download starts
