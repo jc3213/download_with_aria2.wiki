@@ -56,7 +56,7 @@
     - *Firefox only*
     - Save files into the directory where the browser saves
         - Only available when `Use Download Directory` and `Enable Capture Downloads` are enabled
-        - Only available when `Capture Web Request` is disabled
+        - Only available when `Enable Capture Web Request` is disabled
 - `Input field`
     - The preferred download directory for downloads created by this extension
     - Only available when `Use Download Directory` is enabled
@@ -73,15 +73,15 @@
 - **Enable Capture Downloads**
     - Use match and exclude rules to capture browser downloads
     - Priority: `0`
-- **Always Capture Downloads**
-    - Always capture browser downloads excepted exclude rules
-    - Only available when `Enable Capture Downloads` is enabled
-    - Priority: `3`
-- **Capture Web Request**
+- **Enable Capture Web Request**
     - *Firefox only*
     - Only available when `Enable Capture Downloads` is enabled
     - Observe downloads from `webRequest` API instead of `downloads` API
     - Only MIME Type `Application/*` will be captured
+- **Always Capture Downloads**
+    - Always capture browser downloads excepted exclude rules
+    - Only available when `Enable Capture Downloads` is enabled
+    - Priority: `3`
 - **File Size**
     - Priority: `6`
 - **Include File Extensions**
