@@ -34,6 +34,9 @@ function aria2Download(url, options = {}) {
     - `json`: object, or array of objects
     - [JSON syntax](#json-syntax)
 
-## JSON syntax 
+## JSON syntax
+- {`url`, `options`}
+- [{`url`, `options`}, {`url`, `options`}, ...{`url`, `options`}]
+
 - **url**: `string`
 - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
