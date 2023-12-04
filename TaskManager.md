@@ -61,16 +61,16 @@
 - **Task menu**
     - `❌` Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
     - `⚙️` Click to open [task details](#task-options) for the download
-    - `🌌` Click to restart **removed**, or **error** downloads
+    - `♻️` Click to restart **complete**, **removed**, and **error** downloads
         - *Not available for bit-torrent download*
 - **Progress bar**
-    - Click to pause/unpause download session
+    - Click to pause/unpause current download session
 
 #### Task Options
 - **Max Download Speed**
-    - Limit maximum speed
+    - Limit maximum download speed for this download session
 - **Max Upload Speed**
-    - Limit maximum speed
+    - Limit maximum upload speed for this download session
     - *Not available for normal download*
 - **Proxy Server**
     - `🔖` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
