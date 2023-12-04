@@ -1,5 +1,4 @@
 ## Keyboard shortcuts
-- `Alt`+`S`: trigger `Submit` button
 - `Ctrl`+`Enter`: trigger `Submit` button
 - `Ctrl`+`S`: trigger `Options` button
 - `Ctrl`+`A`: trigger `Select All` button
