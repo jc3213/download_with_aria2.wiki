@@ -1,5 +1,4 @@
 ## Keyboard shortcuts
-- `Alt`+`S`: trigger `Submit` button
 - `Ctrl`+`Enter`: trigger `Submit` button
 
 ## Download information
