@@ -20,9 +20,9 @@
 - [Activate the extension](/jc3213/download_with_aria2/wiki/TaskManager)
     - Default: `Alt`+`Shift`+`2`
 - [Open options](/jc3213/download_with_aria2/wiki/Options)
-    - Default: `Alt`+`Shif`t+`A`
+    - Default: `Alt`+`Shift`+`A`
 - [Open new download](/jc3213/download_with_aria2/wiki/NewDownload)
-    - Defalut: `Alt`+`Shif`t+`D`
+    - Defalut: `Alt`+`Shift`+`D`
 
 ## Running status indicator
 - Idle: **Empty**
