@@ -37,7 +37,7 @@
 - **User Agent**
     - Override user agent for all aria2c downloads added by this extension
 - **Display Download Prompt**
-    - Triggers when `Context Menu` and `Capture Browser Downloads`
+    - Triggers by `Context Menu` and `Capture Browser Downloads`
     - Display a slimmed `New Download` window to let user confirm or change the download information
     - The download information will be submitted in `30` seconds
     - Click at `Options` will extend the countdown with `60` seconds
