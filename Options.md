@@ -41,7 +41,9 @@
     - Display a slimmed `New Download` window to let user confirm or change the download information
     - The download information will be submitted in `30` seconds
     - Click at `Options` will extend the countdown with `60` seconds
-- **Forward Request Headers**
+
+#### Request Headers
+- **Enable Forward Request Headers**
     - Triggers when `Context Menu` and `Capture Browser Downloads`
 - **Exclude Domains**
     - The exceptional rules for `Forward Request Headers`
