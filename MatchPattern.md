@@ -15,11 +15,8 @@ www.university.org.eu
 #### available match pattern
 `www.`\
 `www.university.`\
-`www.university.org.` **recommendded**\
+`www.university.org.` **recommended**\
 `eu`\
 `org.eu`\
-`university.org.eu` **recommendded**\
+`university.org.eu` **recommended**\
 `www.university.org.eu`
-
-#### write in options
-`university.org.eu .microsoft.com 192.168.1.`
