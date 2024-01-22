@@ -11,38 +11,36 @@
 - **Secret Token**
     - Reference: `--rpc-secret=${YOUR TOKEN}`
 - **Open JSON-RPC Options**
-    - Switch to [JSON-RPC Options](/jc3213/download_with_aria2/wiki/Options#json-rpc-options)
+    - Switch to [JSON-RPC Options](Options#json-rpc-options)
 
 #### Task Manager
 - **Open in New Tab**
-    - Open [task manager](/jc3213/download_with_aria2/wiki/TaskManager) in a new browser tab instead of toolbar badge popup
+    - Open [task manager](TaskManager) in a new browser tab instead of toolbar badge popup
 - **Refresh Interval**
-    - The period that [task manager](/jc3213/download_with_aria2/wiki/TaskManager) will update the download informations
+    - The period that [task manager](TaskManager) will update the download informations
 
 #### Context Menus
 - **Enable Context Menus**
 - **Cascaded Context Menu**
+- **Display Download Prompt**
+    - Triggers by `Context Menu` and `Capture Browser Downloads`
+    - Display a slimmed `New Download` window to let user confirm or change the download information
+    - The download information will be submitted in `30` seconds
+    - Click at `Options` will extend the countdown with `60` seconds
 - **Download this link**
 - **Download this image**
 - **Download all images on this page**
 
 #### Notifications
 - **When Download Start**
-    - What to do when download starts
+    - Show a notification when a new download starts
 - **When Download Complete**
-    - What to do when download completes
+    - Show a notification when a download completes
     - *Not available in Manifest V3*
 
-#### Advanced
+#### Request Headers
 - **User Agent**
     - Override user agent for all aria2c downloads added by this extension
-- **Display Download Prompt**
-    - Triggers by `Context Menu` and `Capture Browser Downloads`
-    - Display a slimmed `New Download` window to let user confirm or change the download information
-    - The download information will be submitted in `30` seconds
-    - Click at `Options` will extend the countdown with `60` seconds
-
-#### Request Headers
 - **Enable Forward Request Headers**
     - Triggers when `Context Menu` and `Capture Browser Downloads`
 - **Exclude Domains**
@@ -51,6 +49,9 @@
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 #### Download Directory
+- `Input field`
+    - The preferred download directory for downloads created by this extension
+    - Only available when `Use Download Directory` is enabled
 - **Use Download Directory**
     - Save files into any directory that user has defined
     - If an invalid directory path is defined, the files will be saved into aria2c's default download directory
@@ -59,17 +60,15 @@
     - Save files into the directory where the browser saves
         - Only available when `Use Download Directory` and `Enable Capture Downloads` are enabled
         - Only available when `Enable Capture Web Request` is disabled
-- `Input field`
-    - The preferred download directory for downloads created by this extension
-    - Only available when `Use Download Directory` is enabled
 
 #### Proxy Server
-- **Always Use Proxy Server**
-    - Always add proxy server to all new downloads
 - `Input field`
     - The preferred proxy server that will be added to downloads based on `Includes Domains` or `Always Use Proxy Server`
+- **Always Use Proxy Server**
+    - Always add proxy server to all new downloads
 - **Include Domains**
-    - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
+    - *Disabled when `Always Use Proxy Serve` is enabled*
+    - Read about [match pattern](MatchPattern)
 
 #### Capture Browser Downloads
 - **Enable Capture Downloads**
@@ -94,14 +93,14 @@
     - Only available when `Enable Capture Downloads` is enabled
     - Only available when `Always Capture Downloads` is disabled
     - Priority: `4`
-    - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to capture downloads
+    - Use [match pattern](MatchPattern) to capture downloads
 - **Exclude File Extensions**
     - Only available when `Enable Capture Downloads` is enabled
     - Priority: `2`
 - **Exclude Domains**
     - Only available when `Enable Capture Downloads` is enabled
     - Priority: `1`
-    - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) to skip downloads
+    - Use [match pattern](MatchPattern) to skip downloads
 
 ## JSON-RPC options
 
