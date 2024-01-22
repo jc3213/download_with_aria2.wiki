@@ -50,7 +50,7 @@
 - File host domains
 
 ## Download all images
-- Open [detected images](/jc3213/download_with_aria2/wiki/DetectedImages) window
+- Open [detected images](DetectedImages) window
 
 ## Content and message
 - **Content script** run at `document-idle`
