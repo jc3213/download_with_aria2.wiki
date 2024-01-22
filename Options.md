@@ -11,7 +11,7 @@
 - **Secret Token**
     - Reference: `--rpc-secret=${YOUR TOKEN}`
 - **Open JSON-RPC Options**
-    - Switch to [JSON-RPC Options](Options#json-rpc-options)
+    - Switch to [JSON-RPC options](Options#json-rpc-options)
 
 #### Task Manager
 - **Open in New Tab**
@@ -104,9 +104,19 @@
 
 ## JSON-RPC options
 
+#### Common Settings
+- **Back to Extension Options**
+    - Switch to [Extension options](Options#extension-options)
+- **Download Directory**
+- **Disk Cache**
+- **Max Concurrent Downloads**
+- **Global Download Speed**
+- **Global Upload Speed**
+
 #### HTTP/FTP
 - **Max Retries**
 - **Retry Interval**
+- **Max connections per Server**
 - **Download Sections**
 - **Section Size**
 
@@ -117,11 +127,3 @@
 - **Remove Unselected Files**
 - **Seeding Ratio**
 - **Seeding Time**
-
-#### Advanced
-- **Download Directory**
-- **Disk Cache**
-- **Max Concurrent Downloads**
-- **Max connections per Server**
-- **Global Download Speed**
-- **Global Upload Speed**
