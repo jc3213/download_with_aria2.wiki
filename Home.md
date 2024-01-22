@@ -3,7 +3,7 @@
 - Start `aria2` with json-rpc enabled
     - Download and run batchscript [aria2c.cmd](https://github.com/jc3213/batchscript/tree/main/aria2c)
     - Run `aria2c.exe` with parameters [document](//aria2.github.io/manual/en/html/aria2c.html#rpc-options)
-        - `--enable-rpc=true` **required**
+        - `--enable-rpc=true` ***required***
         - `--rpc-allow-origin-all=true`
         - `--rpc-listen-all=true`
         - `--rpc-secret=${YOUR TOKEN}`
