@@ -3,11 +3,16 @@
 - [Reference](https://developer.chrome.com/docs/extensions/mv3/content_scripts/#run_time)
 
 ## Post message
-- { extension_name: "Download With Aria2" }
+- When `load` event is triggered
+ ```javascript
+{ extension_name: "Download With Aria2" }
+```
 
 ## Receive message
-- { aria2c, download }
 - [Message syntax](#Message-syntax)
+```javascript
+{ aria2c, download }
+```
 
 ## Code Sample
 ```javascript
