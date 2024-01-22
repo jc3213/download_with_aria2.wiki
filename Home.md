@@ -30,6 +30,12 @@
 - Error: Red **E**
 - *Not supported in Manifest V3*
 
+## Context menus
+- Download this link
+- Download this image
+- Download all images on this page
+- Cascaded context menus
+
 ## Notification events
 - Event: `When Download Start`
 - Event: `When Download Complete`
@@ -41,7 +47,7 @@
 ## Capture browser downloads
 - File size
 - File extensions
-- File host domain
+- File host domains
 
 ## Download all images
 - Open [detected images](/jc3213/download_with_aria2/wiki/DetectedImages) window
