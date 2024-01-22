@@ -1,10 +1,5 @@
-## How does match pattern work
-Match pattern is used for matching the hostname of `referer` of the download
-
-## How to use match patterns
-**SPACE** is recommendded to split match patterns
-
-## Sample of match pattern
+## How to use
+Match pattern is used for matching the `hostname` of the **referer** of the download
 
 #### referer
 https://www.university.org.eu:8080/myhome/?uid=somenumber
