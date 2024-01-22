@@ -5,15 +5,12 @@
 - **Referer**
 - **Download Urls**
     - String contains multiple valid Urls
-        - Use `Space` key or `Return` key to split
-    - String follows JSON specifications
-        - [JSON syntax](/jc3213/download_with_aria2/wiki/Message#json-syntax)
+    - Use `Space` key or `Return` key to split
 - **File Name**
-    - Will be disabled if **Download Urls** is JSON
 - **Download Directory**
 - **User Agent**
 - **Proxy Server**
-    - `🔖` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
+    - `🔖` add `Proxy Server` in [extension options](Options#advanced) to this download
 - **Download Sections**
 - **Section Size**
 - **Max Connections per Server**
