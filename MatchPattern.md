@@ -11,13 +11,16 @@ www.university.org.eu
 - `www`
 - `www.university`
 - `www.university.org`
-    - **recommended**
+    - *recommended*
 - `eu`
 - `org.eu`
 - `university.org.eu`
-    - **recommended**
+    - *recommended*
 - `www.university.org.eu`
 
 #### use wildcard
-- `.*university.org.eu`
+- `*`
+    - Matching all hostnames
+    - *not recommended*
+- `*.university.org.eu`
 - `www.university.*`
