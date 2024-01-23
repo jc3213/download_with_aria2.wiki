@@ -11,7 +11,7 @@
 ## Receive message
 - [Message syntax](#Message-syntax)
 ```javascript
-{ aria2c, download }
+{ aria2c, params }
 ```
 
 ## Code Sample
@@ -19,12 +19,14 @@
 var aria2c;
 
 window.addEventListener('message', function (event) {
-    aria2c = event.data.extension_name;
+    if (event.data.extension_name === 'Download With Aria2') {
+        aria2c = 'aria2c-jsonrpc-call';
+    }
 });
 
 function aria2Download(url, options = {}) {
     var json = Array.isArray(url) ? url.map(l => ({url: l})) : typeof url === 'string' ? {url} : url;
-    window.postMessage({aria2c, download: {json, options} })
+    window.postMessage({aria2c, params: {json, options} })
 }
 ```
 
