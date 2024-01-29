@@ -1,4 +1,4 @@
-- Options
+- Options Manifest V3
 ![Options](https://github.com/jc3213/download_with_aria2/assets/8744936/d2400c51-2232-476d-9ca0-e29968171048)
 - Options JSON-RPC
 ![Options (JSON-RPC)](https://github.com/jc3213/download_with_aria2/assets/8744936/3152302d-ef1f-410a-8ea1-534380c13e1b)
