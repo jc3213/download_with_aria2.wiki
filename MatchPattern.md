@@ -8,19 +8,6 @@ https://www.university.org.eu:8080/myhome/?uid=somenumber
 www.university.org.eu
 
 #### match patterns
-- `www`
-- `www.university`
-- `www.university.org`
-    - *recommended*
-- `eu`
-- `org.eu`
-- `university.org.eu`
-    - *recommended*
 - `www.university.org.eu`
-
-#### use wildcard
-- `*`
-    - Matching all hostnames
-    - *not recommended*
+- `www.university.org.*`
 - `*.university.org.eu`
-- `www.university.*`
