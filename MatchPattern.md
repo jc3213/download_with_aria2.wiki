@@ -8,6 +8,6 @@ https://www.university.org.eu:8080/myhome/?uid=somenumber
 www.university.org.eu
 
 #### match patterns
-- `www.university.org.eu`
-- `www.university.org.*`
-- `*.university.org.eu`
+`www.university.org.eu`
+`www.university.org.*`
+`*.university.org.eu`
