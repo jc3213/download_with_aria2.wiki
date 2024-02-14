@@ -27,7 +27,6 @@
 - Idle: **Empty**
 - Active: Light Blue **Number**
 - Error: Red **E**
-- *Not supported in Manifest V3*
 
 ## Context menus
 - Download this link
