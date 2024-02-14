@@ -37,7 +37,6 @@
 ## Notification events
 - Event: `When Download Start`
 - Event: `When Download Complete`
-    - *Not supported in Manifest V3*
 
 ## Proxy server for download
 - Protocol: `http` or `https`
