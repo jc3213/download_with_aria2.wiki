@@ -1,9 +1,6 @@
 ## How to use
 Match pattern is used for matching the `hostname` of the **referer** of the download
 
-#### referer
-https://www.university.org.eu:8080/myhome/?uid=somenumber
-
 #### match patterns
 | Target Hostname |  Valid Match Pattern | Invalid Match Pattern |
 | - | - | - |
