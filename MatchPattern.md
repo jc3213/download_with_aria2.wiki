@@ -4,11 +4,6 @@ Match pattern is used for matching the `hostname` of the **referer** of the down
 #### referer
 https://www.university.org.eu:8080/myhome/?uid=somenumber
 
-#### hostname
-www.university.org.eu <br>
-doc.university.org.eu <br>
-university.org.eu
-
 #### match patterns
 | Target Hostname |  Valid Match Pattern | Invalid Match Pattern |
 | - | - | - |
