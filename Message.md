@@ -51,7 +51,7 @@ function aria2DownloadMetalink(filename, b64encode, options = {}) {
 
 #### urls
 - [ {`url`, `options`}, {`url`, `options`}, ...{`url`, `options`} ]
-    - **url**: `string` *required
+    - **url**: `string` *required*
     - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
 
 #### file
