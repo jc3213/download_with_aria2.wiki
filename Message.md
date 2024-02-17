@@ -45,7 +45,7 @@ function aria2DownloadTorrent(filename, b64encode) {
 function aria2DownloadMetalink(filename, b64encode, options = {}) {
     var download = {method: 'aria2.addTorrent', params: [b64encode, options]};
     var file = {name: filename, download};
-    window.postMessage({aria2c, params: { file} });
+    window.postMessage({ aria2c, params: { file} });
 }
 ```
 
