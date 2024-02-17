@@ -19,7 +19,7 @@
     - `aria2c-jsonrpc-call`
 - params *required*
     - [urls](#urls)
-    - [file](#file)
+    - [files](#files)
 
 ## Code Sample
 ```javascript
