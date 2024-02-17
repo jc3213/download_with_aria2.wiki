@@ -24,26 +24,44 @@ window.addEventListener('message', function (event) {
     }
 });
 
-function aria2Download(url, options = {}) {
-    var json = Array.isArray(url) ? url.map(l => ({url: l})) : typeof url === 'string' ? {url} : url;
-    window.postMessage({aria2c, params: {json, options} })
+function aria2DownloadUrl(url, options = {}) {
+    var urls = [ {url, options} ];
+    window.postMessage({ aria2c, params: { urls } });
+}
+
+function aria2DownloadTorrent(filename, b64encode) {
+    var download = {method: 'aria2.addTorrent', params: [b64encode]};
+    var file = {name: filename, download};
+    window.postMessage({ aria2c, params: { file } });
+}
+
+function aria2DownloadMetalink(filename, b64encode, options = {}) {
+    var download = {method: 'aria2.addTorrent', params: [b64encode, options]};
+    var file = {name: filename, download};
+    window.postMessage({aria2c, params: { file} });
 }
 ```
 
 ## Message syntax
-- aria2c
-    - **required**
-    - `Download With Aria2`
-- download
-    - **required**
-    - `url`: string, or array of strings
-    - `options`: object
-    - `json`: object, or array of objects
-    - [JSON syntax](#json-syntax)
+- aria2c *required*
+    - `aria2c-jsonrpc-call`
+- params *required*
+    - [urls](#urls)
+    - [file](#file)
 
-## JSON syntax
-- {`url`, `options`}
-- [{`url`, `options`}, {`url`, `options`}, ...{`url`, `options`}]
+#### urls
+- [ {`url`, `options`}, {`url`, `options`}, ...{`url`, `options`} ]
+    - **url**: `string` *required
+    - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
 
-- **url**: `string`
-- **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
+#### file
+- { `name`, download: { `method`, params: [`b64encode`, `options`] } }
+    - **name**: `string` *required*
+        - The submitted filename
+    - **method**: `string` *required*
+        - **aria2.addTorrent** for `.torrent` file
+        - **aria2.addMetalink** for `.metalink` and `.meta4` file
+    - **b64encode**: `string` *required*
+        - The base64 encoded `.torrent` or `.metalink` or `.meta4` file content
+    - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
+        - Please notice, if you download `.torrent` file, don't set `options`, it will return an error at unknown reason
