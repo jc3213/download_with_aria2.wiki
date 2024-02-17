@@ -37,15 +37,13 @@ function aria2DownloadUrl(url, options = {}) {
 }
 
 function aria2DownloadTorrent(filename, b64encode) {
-    var download = {method: 'aria2.addTorrent', params: [b64encode]};
-    var file = {name: filename, download};
-    window.postMessage({ aria2c, params: { file } });
+    var torrents = [ {name: filename, body: b64encode} ];
+    window.postMessage({ aria2c, params: { files: { torrents } } });
 }
 
 function aria2DownloadMetalink(filename, b64encode, options = {}) {
-    var download = {method: 'aria2.addTorrent', params: [b64encode, options]};
-    var file = {name: filename, download};
-    window.postMessage({ aria2c, params: { file } });
+    var metalinks = [ {name: filename, body: b64encode, options} ];
+    window.postMessage({ aria2c, params: { files: { metalinks } } });
 }
 ```
 
@@ -54,14 +52,11 @@ function aria2DownloadMetalink(filename, b64encode, options = {}) {
     - **url**: `string` *required*
     - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
 
-#### file
-- { `name`, download: { `method`, params: [`b64encode`, `options`] } }
+#### files
+- { torrents: [ {`name`, `body`} ], metalinks: [ {`name`, `body`, `options`} ] }
     - **name**: `string` *required*
         - The submitted filename
-    - **method**: `string` *required*
-        - **aria2.addTorrent** for `.torrent` file
-        - **aria2.addMetalink** for `.metalink` and `.meta4` file
-    - **b64encode**: `string` *required*
+    - **body**: `string` *required*
         - The base64 encoded `.torrent` or `.metalink` or `.meta4` file content
     - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
-        - Please notice, if you download `.torrent` file, don't set `options`, it will return an error at unknown reason
+        - Please notice, when processing `.torrent` file, `options` will not work
