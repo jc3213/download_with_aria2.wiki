@@ -14,6 +14,13 @@
 { aria2c, params }
 ```
 
+## Message syntax
+- aria2c *required*
+    - `aria2c-jsonrpc-call`
+- params *required*
+    - [urls](#urls)
+    - [file](#file)
+
 ## Code Sample
 ```javascript
 var aria2c;
@@ -41,13 +48,6 @@ function aria2DownloadMetalink(filename, b64encode, options = {}) {
     window.postMessage({aria2c, params: { file} });
 }
 ```
-
-## Message syntax
-- aria2c *required*
-    - `aria2c-jsonrpc-call`
-- params *required*
-    - [urls](#urls)
-    - [file](#file)
 
 #### urls
 - [ {`url`, `options`}, {`url`, `options`}, ...{`url`, `options`} ]
