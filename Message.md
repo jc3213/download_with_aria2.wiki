@@ -10,6 +10,7 @@
 
 ## Message syntax
 - aria2c *required*
+    - `aria2c-jsonrpc-echo`
     - `aria2c-jsonrpc-call`
 - params *required*
     - [urls](#urls)
