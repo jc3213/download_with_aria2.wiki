@@ -15,7 +15,7 @@
     - [urls](#urls)
     - [files](#files)
 
-## Code Sample
+## Initiation
 ```javascript
 (function () {
     const connect = function (event) {
@@ -52,23 +52,18 @@
     window.addEventListener('message', connect);
     window.postMessage({aria2c: 'aria2c-jsonrpc-test', source: 'self'});
 })();
-
-
-aria2c.addUri( url , options )
-aria2c.addTorrent( filename , base64encode );
-aria2c.addMetalink( filename , base64encode, options );
 ```
 
-#### urls
-- [ {`url`, `options`}, {`url`, `options`}, ...{`url`, `options`} ]
-    - **url**: `string` *required*
-    - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
-
-#### files
-- { torrents: [ {`name`, `body`} ], metalinks: [ {`name`, `body`, `options`} ] }
-    - **name**: `string` *required*
-        - The submitted filename
-    - **body**: `string` *required*
-        - The base64 encoded `.torrent` or `.metalink` or `.meta4` file content
-    - **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
-        - Please notice, when processing `.torrent` file, `options` will not work
+## Usage
+```javascript
+aria2c.addUri( url , options )
+aria2c.addTorrent( filename , b64encode );
+aria2c.addMetalink( filename , b64encode , options );
+```
+- **url**: `string` *required*
+- **filename**: `string` *required*
+    - The submitted filename
+- **b64encode**: `string` *required*
+    - The base64 encoded `.torrent` or `.metalink` or `.meta4` file content
+- **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
+    - Please notice, when processing `.torrent` file, `options` will not work
