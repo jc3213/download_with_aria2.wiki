@@ -35,8 +35,8 @@
 
 ## Initiation
 ```javascript
-(function () {
-    const connect = function (event) {
+(() => {
+    const connect = (event) => {
         if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
             window.removeEventListener('message', connect);
             window.aria2c = { addUri, addTorrent, addMetalink };
@@ -45,30 +45,30 @@
         }
     };
 
-    const timeout = function () {
+    const timeout = () => {
         window.removeEventListener('message', connect);
         console.error('The browser extension "Download With Aria2" is not installed!');
     };
 
-    const addUri = function (url, options = {}) {
+    const addUri = (url, options = {}) => {
         const urls = [ {url, options} ];
-        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { urls }, source: 'self' });
+        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { urls }, source: 'echo' });
     };
 
-    const addTorrent = function (filename, b64encode) {
+    const addTorrent = (filename, b64encode) => {
         const torrents = [ {name: filename, body: b64encode} ];
-        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { torrents } }, source: 'self' });
+        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { torrents } }, source: 'echo' });
     };
 
-    const addMetalink = function (filename, b64encode, options = {}) {
+    const addMetalink = (filename, b64encode, options = {}) => {
         const metalinks = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { metalinks } }, source: 'self' });
+        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { metalinks } }, source: 'echo' });
     }
 
     const timer = setTimeout(timeout, 30000);
 
     window.addEventListener('message', connect);
-    window.postMessage({aria2c: 'aria2c-jsonrpc-test', source: 'self'});
+    window.postMessage({aria2c: 'aria2c-jsonrpc-echo', source: 'echo'});
 })();
 ```
 
