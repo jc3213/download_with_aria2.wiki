@@ -2,13 +2,7 @@
 - **document idle**
 - [Reference](https://developer.chrome.com/docs/extensions/mv3/content_scripts/#run_time)
 
-## Post message
-- When `load` event is triggered
- ```javascript
-{ extension_name: "Download With Aria2" }
-```
-
-## Receive message
+## Message handler
 - [Message syntax](#Message-syntax)
 ```javascript
 { aria2c, params }
@@ -23,28 +17,46 @@
 
 ## Code Sample
 ```javascript
-var aria2c;
+(function() {
+    const connect = function (event) {
+        if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
+            window.removeEventListener('message', connect);
+            window.aria2c = { addUri, addTorrent, addMetalink };
+            clearTimeout(timer);
+            console.log('You have browser extension "Download With Aria2" installed!');
+        }
+    };
 
-window.addEventListener('message', function (event) {
-    if (event.data.extension_name === 'Download With Aria2') {
-        aria2c = 'aria2c-jsonrpc-call';
+    const timeout = function () {
+        window.removeEventListener('message', connect);
+        console.error('The browser extension "Download With Aria2" is not installed!');
+    };
+
+    const addUri = function (url, options = {}) {
+        const urls = [ {url, options} ];
+        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { urls }, source: 'self' });
+    };
+
+    const addTorrent = function (filename, b64encode) {
+        const torrents = [ {name: filename, body: b64encode} ];
+        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { torrents } }, source: 'self' });
+    };
+
+    const addMetalink = function (filename, b64encode, options = {}) {
+        const metalinks = [ {name: filename, body: b64encode, options} ];
+        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { metalinks } }, source: 'self' });
     }
-});
 
-function aria2DownloadUrl(url, options = {}) {
-    var urls = [ {url, options} ];
-    window.postMessage({ aria2c, params: { urls } });
-}
+    const timer = setTimeout(timeout, 30000);
 
-function aria2DownloadTorrent(filename, b64encode) {
-    var torrents = [ {name: filename, body: b64encode} ];
-    window.postMessage({ aria2c, params: { files: { torrents } } });
-}
+    window.addEventListener('message', connect);
+    window.postMessage({aria2c: 'aria2c-jsonrpc-test', source: 'self'});
+})();
 
-function aria2DownloadMetalink(filename, b64encode, options = {}) {
-    var metalinks = [ {name: filename, body: b64encode, options} ];
-    window.postMessage({ aria2c, params: { files: { metalinks } } });
-}
+
+aria2c.addUri( url , options )
+aria2c.addTorrent( filename , base64encode );
+aria2c.addMetalink( filename , base64encode, options );
 ```
 
 #### urls
