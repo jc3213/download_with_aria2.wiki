@@ -33,7 +33,7 @@
 - options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
     - Please notice, when processing .torrent file, options will not work
 
-## Initiation
+## initialization
 ```javascript
 (() => {
     const connect = (event) => {
