@@ -17,7 +17,7 @@
 
 ## Code Sample
 ```javascript
-(function() {
+(function () {
     const connect = function (event) {
         if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
             window.removeEventListener('message', connect);
