@@ -33,7 +33,7 @@
 - body: string required
     - The base64 encoded .torrent or .metalink or .meta4 file content
 - options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
-    - Please notice, when processing .torrent file, options will not work
+    - Please notice, when processing `.torrent` file, options will not work
 
 ## initialization
 ```javascript
