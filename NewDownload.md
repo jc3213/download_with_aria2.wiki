@@ -1,7 +1,7 @@
-## Keyboard shortcuts
+# Keyboard shortcuts
 - `Ctrl`+`Enter`: trigger `Submit` button
 
-## Download information
+# Download information
 - **Referer**
 - **Download Urls**
     - String contains multiple valid Urls
@@ -16,7 +16,7 @@
 - **Max Connections per Server**
 - **Download Speed**
 
-## Main menus
+# Main menus
 - **Submit**
     - Submit in 30 seconds in **Slim** mode
 - **Upload**
