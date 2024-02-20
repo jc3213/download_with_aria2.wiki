@@ -10,28 +10,66 @@
 
 ## Message syntax
 - aria2c *required*
-    - `aria2c-jsonrpc-echo`
-    - `aria2c-jsonrpc-call`
+    - [aria2c-jsonrpc-echo](#aria2c-jsonrpc-echo)
+    - [aria2c-jsonrpc-call](#aria2c-jsonrpc-call)
 - params
     - *required for **aria2c-jsonrpc-call***
-    - [urls](#urls)
-    - [files](#files)
+
+### aria2-jsonrpc-echo
+```javascript
+window.post({aria2c: 'aria2-jsonrpc-echo'});
+
+window.addEventListener((event) => {
+    if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
+        alert('You have browser extension "Download With Aria2" installed!');
+    }
+});
+```
+
+### aria2c-jsonrpc-call
+#### Download Urls
+```javascript
+const params = { urls };
+window.post({aria2c: `aria2c-jsonrpc-call', params});
+```
+- [urls](#urls)
+#### Download Torrents
+```javascript
+const params = { files: {torrents} };
+window.post({aria2c: `aria2c-jsonrpc-call', params});
+```
+- [torrents](#torrents)
+#### Download Metalinks
+```javascript
+const params = { files: {metalinks} };
+window.post({aria2c: `aria2c-jsonrpc-call', params});
+```
+- [metalinks](#metalinks)
 
 #### urls
 ```javascript
-[ {url, options}, {url, options}, ...{url, options} ]
+[ {url, options}, {url, options}, ..., {url, options} ]
 ```
 - url: string required
 - options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
 
-#### files
+#### torrents
 ```javascript
-{ torrents: [ {name, body} ], metalinks: [ {name, body, options} ] }
+[ {name, body}, {name, body}, ..., {name, body} ]
 ```
 - name: string required
     - The submitted filename
 - body: string required
-    - The base64 encoded .torrent or .metalink or .meta4 file content
+    - The base64 encoded `.torrent` file content
+
+#### metalinks
+```javascript
+[ {name, body, options}, {name, body, options}, ..., {name, body, options} ]
+```
+- name: string required
+    - The submitted filename
+- body: string required
+    - The base64 encoded `.metalink` or `.meta4` file content
 - options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
     - Please notice, when processing `.torrent` file, options will not work
 
