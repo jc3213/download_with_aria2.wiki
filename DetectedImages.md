@@ -1,14 +1,14 @@
-## Keyboard shortcuts
+# Keyboard shortcuts
 - `Ctrl`+`Enter`: trigger `Submit` button
 - `Ctrl`+`S`: trigger `Options` button
 - `Ctrl`+`A`: trigger `Select All` button
 - `Ctrl`+`X`: trigger `Select None` button
 - `Ctrl`+`R`: trigger `Flip Selection` button
 
-## Image preview
+# Image preview
 - Click on images to select/unselect them
 
-## Main menu
+# Main menu
 - **Select All**
     - Select all images
 - **Select None**
@@ -20,7 +20,7 @@
 - **Options**
     - Open download [options](#options)
 
-#### Options
+# Options
 - **Referer**
 - **User Agent**
 - **Proxy Server**
