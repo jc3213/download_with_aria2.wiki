@@ -1,10 +1,10 @@
-## Keyboard shortcuts
+# Keyboard shortcuts
 - `Ctrl`+`Q`: trigger `Queue` button
 - `Ctrl`+`R`: trigger `Purge` button
 - `Ctrl`+`D`: trigger `New DL` button
 - `Ctrl`+`S`: trigger `Options` button
 
-## Main menu
+# Main menu
 - **Queue**
     - Open [Queue Filter](#queue-filter)
 - **Purge**
@@ -25,7 +25,7 @@
 - **Options**
     - Open [options](/jc3213/download_with_aria2/wiki/Options) window
 
-## Queue filter
+# Queue filter
 - Downloading
 - Wait in Queue
 - Download Paused
@@ -33,7 +33,7 @@
 - Download Stopped
 - Error Occured
 
-## Task queues
+# Task queues
 - `Downloading`
    - Tasks those status are `active`
 - `Wait in Queue`
@@ -47,7 +47,7 @@
 - `Error Occured`
    - Tasks those status are `error`
 
-## Task session
+# Task session
 - **Task name**
 - `🖥️` Downloaded size
 - `⏲️` Estimated time
@@ -66,7 +66,7 @@
 - **Progress bar**
     - Click to pause/unpause current download session
 
-#### Task Options
+## Task Options
 - **Max Download Speed**
     - Limit maximum download speed for this download session
 - **Max Upload Speed**
@@ -85,7 +85,7 @@
 - **Remove Unselected Files**
     - *Only available for bit-torrent downloads*
 
-#### Task files
+## Task files
 - File index
     - Click to select/unselect file
     - Selected: Blue
@@ -94,7 +94,7 @@
 - File size
 - Complete ratio
 
-#### Task uris
+## Task uris
 - **New download uri**
     - **New uri**
     - `➕` Click to add the **new uri** to the download
