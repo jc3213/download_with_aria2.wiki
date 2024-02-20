@@ -1,11 +1,11 @@
-## First of all
+# First of all
 - Download and extract latest stable [source code](https://github.com/jc3213/download_with_aria2/releases/latest)
 
-## Windows
+# Windows
 - Download and install [7-zip](https://7-zip.org/)
 - Run `win_build.cmd` and follow the instructions
 
-## Linux
+# Linux
 - Install `zip` from software sources or elsewhere.
 - Run `linux_build.sh` and follow the instructions
 - If the browser parameter `firefox` or `chromium` is specified, the extension can be compiled without interaction.
