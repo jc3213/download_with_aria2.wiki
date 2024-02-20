@@ -1,11 +1,11 @@
-## Keyboard shortcuts
+# Keyboard shortcuts
 - `Ctrl`+`S`: trigger `Save` button
 - `Ctrl`+`Z`: trigger `Undo` button
 - `Ctrl`+`Y`: trigger `Redo` button
 
-## Extension options
+# Extension options
 
-#### JSON-RPC
+## JSON-RPC
 - **URI Address**
     - The link of aria2c json-rpc server
 - **Secret Token**
@@ -13,13 +13,13 @@
 - **Open JSON-RPC Options**
     - Switch to [JSON-RPC options](Options#json-rpc-options)
 
-#### Task Manager
+## Task Manager
 - **Open in New Tab**
     - Open [task manager](TaskManager) in a new browser tab instead of toolbar badge popup
 - **Refresh Interval**
     - The period that [task manager](TaskManager) will update the download informations
 
-#### Context Menus
+## Context Menus
 - **Enable Context Menus**
 - **Cascaded Context Menu**
 - **Display Download Prompt**
@@ -31,14 +31,14 @@
 - **Download this image**
 - **Download all images on this page**
 
-#### Notifications
+## Notifications
 - **When Download Start**
     - Show a notification when a new download starts
 - **When Download Complete**
     - Show a notification when a download completes
     - *Not available in Manifest V3*
 
-#### Request Headers
+## Request Headers
 - **User Agent**
     - Override user agent for all aria2c downloads added by this extension
 - **Enable Forward Request Headers**
@@ -48,7 +48,7 @@
     - Only available when `Forward Request Headers` is enabled
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
-#### Download Directory
+## Download Directory
 - `Input field`
     - The preferred download directory for downloads created by this extension
     - Only available when `Use Download Directory` is enabled
@@ -61,7 +61,7 @@
         - Only available when `Use Download Directory` and `Enable Capture Downloads` are enabled
         - Only available when `Enable Capture Web Request` is disabled
 
-#### Proxy Server
+## Proxy Server
 - `Input field`
     - The preferred proxy server that will be added to downloads based on `Includes Domains` or `Always Use Proxy Server`
 - **Always Use Proxy Server**
@@ -70,7 +70,7 @@
     - *Disabled when `Always Use Proxy Serve` is enabled*
     - Read about [match pattern](MatchPattern)
 
-#### Capture Browser Downloads
+## Capture Browser Downloads
 - **Enable Capture Downloads**
     - Use match and exclude rules to capture browser downloads
     - Priority: `0`
@@ -102,9 +102,9 @@
     - Priority: `1`
     - Use [match pattern](MatchPattern) to skip downloads
 
-## JSON-RPC options
+# JSON-RPC options
 
-#### Common Settings
+## Common Settings
 - **Back to Extension Options**
     - Switch to [Extension options](Options#extension-options)
 - **Download Directory**
@@ -113,14 +113,14 @@
 - **Global Download Speed**
 - **Global Upload Speed**
 
-#### HTTP/FTP
+## HTTP/FTP
 - **Max Retries**
 - **Retry Interval**
 - **Max connections per Server**
 - **Download Sections**
 - **Section Size**
 
-#### BitTorrent
+## BitTorrent
 - **Listening Port**
 - **Max Peers**
 - **Auto Parse Torrent**
