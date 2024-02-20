@@ -1,4 +1,4 @@
-## First of all
+# First of all
 - Download [aria2 download utility](/aria2/aria2/releases/latest)
 - Start `aria2` with json-rpc enabled
     - Download and run batchscript [aria2c.cmd](https://github.com/jc3213/batchscript/tree/main/aria2c)
@@ -9,7 +9,7 @@
         - `--rpc-secret=${YOUR TOKEN}`
 - Install **[Download with Aria2](/jc3213/download_with_aria2#download-the-extension)** for your browser
 
-## Keyboard shortcuts
+# Keyboard shortcuts
 - **Chromium**
     - Open `chrome://extensions/shortcuts/`
 - **Firefox**
@@ -23,38 +23,38 @@
 - [Open new download](/jc3213/download_with_aria2/wiki/NewDownload)
     - Defalut: `Alt`+`Shift`+`D`
 
-## Running status indicator
+# Running status indicator
 - Idle: **Empty**
 - Active: Light Blue **Number**
 - Error: Red **E**
 
-## Context menus
+# Context menus
 - Download this link
 - Download this image
 - Download all images on this page
 - Cascaded context menus
 
-## Notification events
+# Notification events
 - Event: `When Download Start`
 - Event: `When Download Complete`
 
-## Proxy server for download
+# Proxy server for download
 - Protocol: `http` or `https`
 
-## Capture browser downloads
+# Capture browser downloads
 - File size
 - File extensions
 - File host domains
 
-## Download all images
+# Download all images
 - Open [detected images](DetectedImages) window
 
-## Content and message
+# Content and message
 - **Content script** run at `document-idle`
 - Send message
 - Receive message
 - Read [Wiki:Message](message)
 
-## Alternative Manager
+# Alternative Manager
 - [Aria2 WebUI](https://ziahamza.github.io/webui-aria2/)
 - [AriaNG](https://aria2ng.github.io/)
