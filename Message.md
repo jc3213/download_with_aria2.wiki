@@ -13,7 +13,7 @@
 
 ## aria2-jsonrpc-echo
 ```javascript
-window.post({aria2c: 'aria2-jsonrpc-echo'});
+window.postMessage({aria2c: 'aria2-jsonrpc-echo'});
 
 window.addEventListener((event) => {
     if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
@@ -27,21 +27,21 @@ window.addEventListener((event) => {
 ### Download Urls
 ```javascript
 const params = { urls };
-window.post({aria2c: `aria2c-jsonrpc-call', params});
+window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
 ```
 - [urls](#urls)
 
 ### Download Torrents
 ```javascript
 const params = { files: {torrents} };
-window.post({aria2c: `aria2c-jsonrpc-call', params});
+window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
 ```
 - [torrents](#torrents)
 
 ### Download Metalinks
 ```javascript
 const params = { files: {metalinks} };
-window.post({aria2c: `aria2c-jsonrpc-call', params});
+window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
 ```
 - [metalinks](#metalinks)
 
@@ -70,7 +70,6 @@ window.post({aria2c: `aria2c-jsonrpc-call', params});
 - body: string required
     - The base64 encoded `.metalink` or `.meta4` file content
 - options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
-    - Please notice, when processing `.torrent` file, options will not work
 
 ### initialization
 ```javascript
