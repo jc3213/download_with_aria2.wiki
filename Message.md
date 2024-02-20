@@ -1,21 +1,21 @@
-## Run time
+# Run time
 - **document idle**
 - [Reference](https://developer.chrome.com/docs/extensions/mv3/content_scripts/#run_time)
 
-## Message handler
+# Message handler
 - [Message syntax](#Message-syntax)
 ```javascript
 { aria2c, params }
 ```
 
-## Message syntax
+# Message syntax
 - aria2c *required*
     - [aria2c-jsonrpc-echo](#aria2c-jsonrpc-echo)
     - [aria2c-jsonrpc-call](#aria2c-jsonrpc-call)
 - params
     - *required for **aria2c-jsonrpc-call***
 
-### aria2-jsonrpc-echo
+## aria2-jsonrpc-echo
 ```javascript
 window.post({aria2c: 'aria2-jsonrpc-echo'});
 
@@ -26,20 +26,23 @@ window.addEventListener((event) => {
 });
 ```
 
-### aria2c-jsonrpc-call
-#### Download Urls
+## aria2c-jsonrpc-call
+
+### Download Urls
 ```javascript
 const params = { urls };
 window.post({aria2c: `aria2c-jsonrpc-call', params});
 ```
 - [urls](#urls)
-#### Download Torrents
+
+### Download Torrents
 ```javascript
 const params = { files: {torrents} };
 window.post({aria2c: `aria2c-jsonrpc-call', params});
 ```
 - [torrents](#torrents)
-#### Download Metalinks
+
+### Download Metalinks
 ```javascript
 const params = { files: {metalinks} };
 window.post({aria2c: `aria2c-jsonrpc-call', params});
@@ -73,7 +76,7 @@ window.post({aria2c: `aria2c-jsonrpc-call', params});
 - options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
     - Please notice, when processing `.torrent` file, options will not work
 
-## initialization
+### initialization
 ```javascript
 (() => {
     const connect = (event) => {
@@ -112,7 +115,7 @@ window.post({aria2c: `aria2c-jsonrpc-call', params});
 })();
 ```
 
-## Usage
+### Usage
 ```javascript
 aria2c.addUri( url , options )
 aria2c.addTorrent( filename , b64encode );
