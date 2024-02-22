@@ -49,27 +49,29 @@ window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
 ```javascript
 [ {url, options}, {url, options}, ..., {url, options} ]
 ```
-- url: string required
-- options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+- url: string *required*
+- options: object *optional*
+    - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
 
 #### torrents
 ```javascript
 [ {name, body}, {name, body}, ..., {name, body} ]
 ```
-- name: string required
+- name: string *required*
     - The submitted filename
-- body: string required
+- body: string *required*
     - The base64 encoded `.torrent` file content
 
 #### metalinks
 ```javascript
 [ {name, body, options}, {name, body, options}, ..., {name, body, options} ]
 ```
-- name: string required
+- name: string *required*
     - The submitted filename
-- body: string required
+- body: string *required*
     - The base64 encoded `.metalink` or `.meta4` file content
-- options: object [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+- options: object *optional*
+    - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
 
 ### initialization
 ```javascript
@@ -121,5 +123,6 @@ aria2c.addMetalink( filename , b64encode , options );
     - The submitted filename
 - **b64encode**: `string` *required*
     - The base64 encoded `.torrent` or `.metalink` or `.meta4` file content
-- **options**: `object` [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
+- **options**: `object` *optional*
+    - [aria2 options](//aria2.github.io/manual/en/html/aria2c.html#options)
     - Please notice, when processing `.torrent` file, `options` will not work
