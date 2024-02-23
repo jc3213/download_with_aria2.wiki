@@ -17,7 +17,7 @@ window.addEventListener('message', aria2MessageHandler);
 window.postMessage({aria2c: 'aria2-jsonrpc-echo'});
 function aria2MessageHandler(event) {
     if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
-        alert('You have browser extension "Download With Aria2" installed!');
+        console.log('You have browser extension "Download With Aria2" installed!');
         window.removeEventListener('message', aria2MessageHandler);
     }
 }
