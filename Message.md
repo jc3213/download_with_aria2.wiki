@@ -6,15 +6,15 @@
 
 # Message syntax
 - aria2c *required*
-    - [aria2c-jsonrpc-echo](#aria2c-jsonrpc-echo)
-    - [aria2c-jsonrpc-call](#aria2c-jsonrpc-call)
+    - [aria2c_jsonrpc_echo](#aria2c_jsonrpc_echo)
+    - [aria2c_jsonrpc_call](#aria2c_jsonrpc_call)
 - params
-    - *required for **aria2c-jsonrpc-call***
+    - *required for **aria2c_jsonrpc_call***
 
-## aria2-jsonrpc-echo
+## aria2_jsonrpc_echo
 ```javascript
 window.addEventListener('message', aria2MessageHandler);
-window.postMessage({aria2c: 'aria2-jsonrpc-echo'});
+window.postMessage({aria2c: 'aria2_jsonrpc_echo'});
 function aria2MessageHandler(event) {
     if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
         console.log('You have browser extension "Download With Aria2" installed!');
@@ -23,26 +23,26 @@ function aria2MessageHandler(event) {
 }
 ```
 
-## aria2c-jsonrpc-call
+## aria2c_jsonrpc_call
 
 ### Download Urls
 ```javascript
 const params = { urls };
-window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
+window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ```
 - [urls](#urls)
 
 ### Download Torrents
 ```javascript
 const params = { files: {torrents} };
-window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
+window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ```
 - [torrents](#torrents)
 
 ### Download Metalinks
 ```javascript
 const params = { files: {metalinks} };
-window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
+window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ```
 - [metalinks](#metalinks)
 
@@ -93,23 +93,23 @@ window.postMessage({aria2c: `aria2c-jsonrpc-call', params});
 
     const addUri = (url, options = {}) => {
         const urls = [ {url, options} ];
-        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { urls }, source: 'echo' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls }, source: 'echo' });
     };
 
     const addTorrent = (filename, b64encode) => {
         const torrents = [ {name: filename, body: b64encode} ];
-        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { torrents } }, source: 'echo' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { files: { torrents } }, source: 'echo' });
     };
 
     const addMetalink = (filename, b64encode, options = {}) => {
         const metalinks = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c-jsonrpc-call', params: { files: { metalinks } }, source: 'echo' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { files: { metalinks } }, source: 'echo' });
     }
 
     const timer = setTimeout(timeout, 30000);
 
     window.addEventListener('message', connect);
-    window.postMessage({aria2c: 'aria2c-jsonrpc-echo', source: 'echo'});
+    window.postMessage({aria2c: 'aria2c_jsonrpc_echo', source: 'echo'});
 })();
 ```
 
