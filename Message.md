@@ -93,17 +93,17 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 
     const addUri = (url, options = {}) => {
         const urls = [ {url, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls }, source: 'echo' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls }, source: 'call' });
     };
 
     const addTorrent = (filename, b64encode) => {
         const torrents = [ {name: filename, body: b64encode} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { files: { torrents } }, source: 'echo' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { files: { torrents } }, source: 'call' });
     };
 
     const addMetalink = (filename, b64encode, options = {}) => {
         const metalinks = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { files: { metalinks } }, source: 'echo' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { files: { metalinks } }, source: 'call' });
     }
 
     const timer = setTimeout(timeout, 30000);
