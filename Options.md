@@ -5,6 +5,9 @@
 
 # Extension options
 
+## Default Options
+- Download and import [default.json](https://jc3213.github.io/download_with_aria2/default.json)
+
 ## JSON-RPC
 - **URI Address**
     - The link of aria2c json-rpc server
