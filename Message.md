@@ -56,7 +56,7 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 
 #### torrents
 ```javascript
-[ {name, body}, {name, body}, ..., {name, body} ]
+[ {name, body, options}, {name, body, options}, ..., {name, body, options} ]
 ```
 - name: string *required*
     - The submitted filename
@@ -97,7 +97,7 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
     };
 
     const addTorrent = (filename, b64encode, options = {}) => {
-        const torrents = [ {name: filename, body: b64encode} ];
+        const torrents = [ {name: filename, body: b64encode, options} ];
         window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { { torrents }, source: 'call' });
     };
 
