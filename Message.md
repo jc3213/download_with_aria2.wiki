@@ -96,7 +96,7 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
         window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls }, source: 'call' });
     };
 
-    const addTorrent = (filename, b64encode) => {
+    const addTorrent = (filename, b64encode, options = {}) => {
         const torrents = [ {name: filename, body: b64encode} ];
         window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { { torrents }, source: 'call' });
     };
@@ -116,7 +116,7 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ### Usage
 ```javascript
 aria2c.addUri( url , options )
-aria2c.addTorrent( filename , b64encode );
+aria2c.addTorrent( filename , b64encode , options );
 aria2c.addMetalink( filename , b64encode , options );
 ```
 - **url**: `string` *required*
