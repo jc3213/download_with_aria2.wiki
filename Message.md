@@ -98,12 +98,12 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 
     const addTorrent = (filename, b64encode, options = {}) => {
         const torrents = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { { torrents }, source: 'call' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { torrents }, source: 'call' });
     };
 
     const addMetalink = (filename, b64encode, options = {}) => {
         const metalinks = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { { metalinks }, source: 'call' });
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { metalinks }, source: 'call' });
     }
 
     const timer = setTimeout(timeout, 30000);
