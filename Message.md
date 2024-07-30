@@ -34,14 +34,14 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 
 ### Download Torrents
 ```javascript
-const params = { files: {torrents} };
+const params = { torrents };
 window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ```
 - [torrents](#torrents)
 
 ### Download Metalinks
 ```javascript
-const params = { files: {metalinks} };
+const params = { metalinks };
 window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ```
 - [metalinks](#metalinks)
