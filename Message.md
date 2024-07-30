@@ -50,27 +50,19 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ```javascript
 [ {url, options}, {url, options}, ..., {url, options} ]
 ```
-- url: string *required*
-- options: object *optional*
-    - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
-
 #### torrents
 ```javascript
 [ {name, body, options}, {name, body, options}, ..., {name, body, options} ]
 ```
-- name: string *required*
-    - The submitted filename
-- body: string *required*
-    - The base64 encoded `.torrent` file content
-
 #### metalinks
 ```javascript
 [ {name, body, options}, {name, body, options}, ..., {name, body, options} ]
 ```
+- url: string *required*
 - name: string *required*
     - The submitted filename
 - body: string *required*
-    - The base64 encoded `.metalink` or `.meta4` file content
+    - The base64 encoded `.torrent` or `.metalink` file content
 - options: object *optional*
     - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
 
