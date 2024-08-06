@@ -8,7 +8,7 @@ Match pattern is used for matching the `hostname` of the **referer** of the down
 | www.university.org.eu | www.university.org.eu <br> \*.university.org.eu <br> \*.org.eu |
 | doc.university.org.eu | doc.university.org.eu <br> doc.university.* <br> doc.university* |
 | user.university.org.eu | *.user.university.org.eu <br> \*university.org.eu <br> \*.university.org.eu |
-
+| 192.168.1.1 | 192.168.1.\* <br> 192.168.\* <br> 192.\* |
 
 ## file extension
 | Target File Name |  Valid Match Pattern |
