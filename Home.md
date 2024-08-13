@@ -7,7 +7,7 @@
         - `--rpc-allow-origin-all=true`
         - `--rpc-listen-all=true`
         - `--rpc-secret=${YOUR TOKEN}`
-- Install **[Download with Aria2](/jc3213/download_with_aria2#download-the-extension)** for your browser
+- Install **[Download with Aria2](/jc3213/download_with_aria2?tab=readme-ov-file#install-the-extension)** for your browser
 
 # Keyboard shortcuts
 - **Chromium**
