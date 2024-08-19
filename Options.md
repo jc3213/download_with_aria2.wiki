@@ -25,16 +25,13 @@
 ## Context Menus
 - **Enable Context Menus**
 - **Cascaded Context Menu**
-- **Display Download Prompt**
-    - Triggers by `Context Menu` and `Capture Browser Downloads`
-    - Display a slimmed `New Download` window to let user confirm or change the download information
-    - The download information will be submitted in `30` seconds
-    - Click at `Options` will extend the countdown with `60` seconds
 - **Download this link**
 - **Download this image**
 - **Download all images on this page**
 
 ## Notifications
+- **When Installed or Updated**
+    - Show a notification when extension is installed or updated
 - **When Download Start**
     - Show a notification when a new download starts
 - **When Download Complete**
@@ -67,7 +64,7 @@
 ## Proxy Server
 - `Input field`
     - The preferred proxy server that will be added to downloads based on `Includes Domains` or `Always Use Proxy Server`
-- **Always Use Proxy Server** Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)
+- **Always Use Proxy Server** *Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)*
     - Always add proxy server to all new downloads
 - **Include Hosts**
     - Add `*` will work the same as **Always Use Proxy Server**
@@ -82,7 +79,7 @@
     - Only available when `Enable Capture Downloads` is enabled
     - Observe downloads from `webRequest` API instead of `downloads` API
     - Only MIME Type `Application/*` will be captured
-- **Always Capture Downloads** Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)
+- **Always Capture Downloads** *Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)*
     - Always capture browser downloads excepted exclude rules
     - Only available when `Enable Capture Downloads` is enabled
 - **Include File Size Above**
