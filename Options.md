@@ -42,13 +42,13 @@
     - *Not available in Manifest V3*
 
 ## Request Headers
-- **User Agent**
+- **Override User Agent**
     - Override user agent for all aria2c downloads added by this extension
-- **Enable Forward Request Headers**
-    - Triggers when `Context Menu` and `Capture Browser Downloads`
+- **User Agent**
+    - The preffered User-Agent string`
 - **Exclude Domains**
-    - The exceptional rules for `Forward Request Headers`
-    - Only available when `Forward Request Headers` is enabled
+    - The exceptional rules for `Request Headers`
+    - Add `*` will disable `Request Headers` function
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Download Directory
@@ -67,10 +67,10 @@
 ## Proxy Server
 - `Input field`
     - The preferred proxy server that will be added to downloads based on `Includes Domains` or `Always Use Proxy Server`
-- **Always Use Proxy Server**
+- **Always Use Proxy Server** Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)
     - Always add proxy server to all new downloads
-- **Include Domains**
-    - *Disabled when `Always Use Proxy Serve` is enabled*
+- **Include Hosts**
+    - Add `*` will work the same as **Always Use Proxy Server**
     - Read about [match pattern](MatchPattern)
 
 ## Capture Browser Downloads
@@ -82,28 +82,35 @@
     - Only available when `Enable Capture Downloads` is enabled
     - Observe downloads from `webRequest` API instead of `downloads` API
     - Only MIME Type `Application/*` will be captured
-- **Always Capture Downloads**
+- **Always Capture Downloads** Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)
     - Always capture browser downloads excepted exclude rules
     - Only available when `Enable Capture Downloads` is enabled
-    - Priority: `3`
-- **File Size**
+- **Include File Size Above**
+    - Capture downlods those file size are above target value
+    - Type: `Integer`
     - Priority: `6`
-- **Include File Extensions**
+- **Exclude File Size Below**
+    - Ignore downlods those file size are below target value
+    - Type: `Integer`
+    - Priority: `3`
+- **Inlucde Hosts**
     - Only available when `Enable Capture Downloads` is enabled
-    - Only available when `Always Capture Downloads` is disabled
-    - Priority: `5`
-- **Inlucde Domains**
-    - Only available when `Enable Capture Downloads` is enabled
-    - Only available when `Always Capture Downloads` is disabled
     - Priority: `4`
+    - Add `*` will work the same as `Always Capture Downloads`
     - Use [match pattern](MatchPattern) to capture downloads
-- **Exclude File Extensions**
-    - Only available when `Enable Capture Downloads` is enabled
-    - Priority: `2`
-- **Exclude Domains**
+- **Exclude Hosts**
     - Only available when `Enable Capture Downloads` is enabled
     - Priority: `1`
+    - Add `*` will ignore all downloads
     - Use [match pattern](MatchPattern) to skip downloads
+- **Include File Extensions**
+    - Only available when `Enable Capture Downloads` is enabled
+    - Add `*` will work the same as `Always Capture Downloads`
+    - Priority: `5`
+- **Exclude File Extensions**
+    - Only available when `Enable Capture Downloads` is enabled
+    - Add `*` will ignore all downloads
+    - Priority: `2`
 
 # JSON-RPC options
 
