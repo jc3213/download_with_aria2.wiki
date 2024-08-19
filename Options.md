@@ -40,12 +40,12 @@
 
 ## Request Headers
 - **Override User Agent**
-    - Override user agent for all aria2c downloads added by this extension
+    - Override user agent for all downloads
 - **User Agent**
     - The preffered User-Agent string`
 - **Exclude Domains**
     - The exceptional rules for `Request Headers`
-    - Add `*` will disable `Request Headers` function
+    - Add `*` will disable the `Request Headers` function
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Download Directory
