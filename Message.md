@@ -16,8 +16,7 @@
 window.addEventListener('message', aria2MessageHandler);
 window.postMessage({aria2c: 'aria2_jsonrpc_echo'});
 function aria2MessageHandler(event) {
-    if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
-        console.log('You have browser extension "Download With Aria2" installed!');
+    if (event.data.extension_name && event.data.extension_version) {
         window.removeEventListener('message', aria2MessageHandler);
     }
 }
@@ -75,14 +74,13 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
             window.removeEventListener('message', connect);
             window.aria2c = { addUri, addTorrent, addMetalink };
             clearTimeout(timer);
-            console.log('You have browser extension "Download With Aria2" installed!');
         }
     };
 
     // Function to handle timeout if the extension is not detected
     const timeout = () => {
         window.removeEventListener('message', connect);
-        console.error('The browser extension "Download With Aria2" is not installed!');
+        console.error('The browser has not installed "Download With Aria2"');
     };
 
     // Function to add a URI to aria2c
