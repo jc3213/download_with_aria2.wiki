@@ -69,6 +69,7 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 ### initialization
 ```javascript
 (() => {
+    // Function to handle messages from the content script
     const connect = (event) => {
         if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
             window.removeEventListener('message', connect);
@@ -78,30 +79,38 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
         }
     };
 
+    // Function to handle timeout if the extension is not detected
     const timeout = () => {
         window.removeEventListener('message', connect);
         console.error('The browser extension "Download With Aria2" is not installed!');
     };
 
+    // Function to add a URI to aria2c
     const addUri = (url, options = {}) => {
-        const urls = [ {url, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls }, source: 'call' });
+        const urls = [{ url, options }];
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls } });
     };
 
+    // Function to add a torrent to aria2c
     const addTorrent = (filename, b64encode, options = {}) => {
-        const torrents = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { torrents }, source: 'call' });
+        const torrents = [{ name: filename, body: b64encode, options }];
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { torrents } });
     };
 
+    // Function to add a metalink to aria2c
     const addMetalink = (filename, b64encode, options = {}) => {
-        const metalinks = [ {name: filename, body: b64encode, options} ];
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { metalinks }, source: 'call' });
-    }
+        const metalinks = [{ name: filename, body: b64encode, options }];
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { metalinks } });
+    };
 
+    // Set a timer to check for extension response
     const timer = setTimeout(timeout, 30000);
 
+    // Add event listener for messages from the content script
     window.addEventListener('message', connect);
-    window.postMessage({aria2c: 'aria2c_jsonrpc_echo', source: 'echo'});
+
+    // Send initial message to check for the extension
+    window.postMessage({ aria2c: 'aria2c_jsonrpc_echo', alert: true });
 })();
 ```
 
