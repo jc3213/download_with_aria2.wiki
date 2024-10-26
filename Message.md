@@ -71,7 +71,7 @@ window.postMessage({aria2c: `aria2c_jsonrpc_call', params});
 (() => {
     // Function to handle messages from the content script
     const connect = (event) => {
-        if (event.data.source === 'aria2c' && event.data.extension_name === 'Download With Aria2') {
+        if (event.data.extension_name && event.data.extension_version) {
             window.removeEventListener('message', connect);
             window.aria2c = { addUri, addTorrent, addMetalink };
             clearTimeout(timer);
