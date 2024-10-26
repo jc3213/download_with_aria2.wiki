@@ -1,6 +1,6 @@
-# Syntax
+## Syntax
 - aria2c *required*
-    - [aria2c_jsonrpc_echo](#aria2c_jsonrpc_echo)
+    - [aria2c_jsonrpc_echo](#code-sample)
     - [aria2c_jsonrpc_call](#aria2c_jsonrpc_call)
 - params
     - *required for **aria2c_jsonrpc_call***
