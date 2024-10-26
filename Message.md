@@ -33,7 +33,7 @@
     window.addEventListener('message', connect);
 
     // Send echo to browser extension "Download with Aria2"
-    window.postMessage({ aria2c: 'aria2c_jsonrpc_echo', alert: true });
+    window.postMessage({ aria2c: 'aria2c_jsonrpc_echo' });
 })();
 
 aria2Call( url , options );
