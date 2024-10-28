@@ -13,7 +13,7 @@
         if (event.data.extension_name && event.data.extension_version) {
             clearTimeout(timer);
             self.removeEventListener('message', connect);
-            self.aria2Call = (url, options = {}) => self.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: { urls: [{ url, options }] } });
+            self.aria2Call = (url, options = {}) => self.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: [{ url, options }] });
             console.log(event.data.message); // Use `alert` if you'd like visual notification
         }
     };
