@@ -31,6 +31,7 @@
     self.postMessage({ aria2c: 'aria2c_jsonrpc_echo' });
 })();
 
+aria2Call( url );
 aria2Call( url , options );
 ```
 
