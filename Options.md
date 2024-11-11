@@ -9,10 +9,16 @@
 - Download and import [default.json](https://jc3213.github.io/download_with_aria2/default.json)
 
 ## JSON-RPC
+- **Scheme**
+    - The scheme of aria2c json-rpc server
 - **URI Address**
     - The link of aria2c json-rpc server
 - **Secret Token**
     - Reference: `--rpc-secret=${YOUR TOKEN}`
+- **Retries**
+    - The maximum retries when JSON-RPC is unreachable
+- **Retry Interval**
+    - The time interval between retries
 - **Open JSON-RPC Options**
     - Switch to [JSON-RPC options](Options#json-rpc-options)
 
