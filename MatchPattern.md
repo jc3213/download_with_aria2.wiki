@@ -9,16 +9,18 @@ Match pattern is used for matching the `hostname` of the **referer** of the down
    - Matches `example.com`, `example.co.uk`
    - Doesen't Match `www.example.com`, `example-test.com`
 
-| Target Hostname |  Valid Match Pattern |
-| - | - |
-| All hostnames | * |
-| www.university.org.eu | www.university.org.eu <br> \*.university.org.eu <br> \*.org.eu |
-| doc.university.org.eu | doc.university.org.eu <br> doc.university.org.* <br> doc.university.* |
-| 192.168.1.1 | 192.168.1.\* <br> 192.168.\* <br> 192.\* |
+| Match Pattern | Target Hostname |
+| :-: | :-: |
+| * | All hostnames |
+| www.university.org.eu <br> \*.university.org.eu <br> \*.org.eu | www.university.org.eu |
+| doc.university.org.eu <br> doc.university.org.* <br> doc.university.* | doc.university.org.eu |
+| 192.168.1.\* <br> 192.168.\* <br> 192.\* | 192.168.1.1 |
+
 
 ## file extension
-| Target File Name |  Valid Match Pattern |
-| - | - |
-| All file extensions | * |
-| mydownloads.zip | zip |
-| mydownloads.exe | exe |
+| Match Pattern | Target File Name |
+| :-: | :-: |
+| * | All file extensions |
+| zip | mydownloads.zip |
+| exe | mydownloads.exe |
+
