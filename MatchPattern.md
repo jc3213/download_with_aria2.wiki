@@ -14,5 +14,5 @@ Match pattern is used for matching the `hostname` of the **referer** of the down
 | Target File Name |  Valid Match Pattern |
 | - | - |
 | All file extensions | * |
-| mydownloads.zip | .zip <br> \*.zip |
-| mydownloads.exe | .exe <br> \*.exe |
+| mydownloads.zip | zip |
+| mydownloads.exe | exe |
