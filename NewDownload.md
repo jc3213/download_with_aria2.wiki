@@ -1,5 +1,6 @@
 # Keyboard shortcuts
 - `Ctrl`+`Enter`: trigger `Submit` button
+- `Alt`+`S`: trigger `Submit` button
 
 # Download information
 - **Referer**
@@ -10,7 +11,7 @@
 - **Download Directory**
 - **User Agent**
 - **Proxy Server**
-    - `🔖` add `Proxy Server` in [extension options](Options#advanced) to this download
+    - `⚡️` add `Proxy Server` in [extension options](Options#advanced) to this download
 - **Download Sections**
 - **Section Size**
 - **Max Connections per Server**
@@ -23,7 +24,3 @@
     - Bit-torrent: `.torrent` files
     - Metalink: `.metalink`, and `.meta4` files
     - *Only available in **Full** mode*
-- **Options**
-    - Toggle to **Mixed Full** mode
-    - Extend countdown with 90 seconds (**30 → 120**, **12 → 102**)
-    - *Only available in **Slim** mode*
