@@ -2,6 +2,9 @@
 - `Ctrl`+`Enter`: trigger `Submit` button
 - `Alt`+`S`: trigger `Submit` button
 
+# Screenshot
+![NewDownload](https://github.com/user-attachments/assets/0923fca4-d222-4d23-ab6a-3257d45dfe39)
+
 # Download information
 - **Referer**
 - **Download Urls**
