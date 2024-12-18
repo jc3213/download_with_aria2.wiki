@@ -21,7 +21,7 @@
     // Set a timer if no response is recieved
     const timer = setTimeout(() => {
         window.removeEventListener('message', connect);
-        console.error('The browser has not installed "Download With Aria2"'); // Use `alert` if you'd like visual notification
+        console.error('"Download With Aria2" is not installed'); // Use `alert` if you'd like visual notification
     }, 30000);
 
     // Add event listener to handle the echo response
