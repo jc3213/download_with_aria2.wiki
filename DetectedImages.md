@@ -2,7 +2,7 @@
 - `Ctrl`+`Enter`: trigger `Submit` button
 - `Ctrl`+`S`: trigger `Options` button
 - `Ctrl`+`A`: trigger `Select All` button
-- `Ctrl`+`X`: trigger `Select None` button
+- `Ctrl`+`E`: trigger `Select None` button
 - `Ctrl`+`R`: trigger `Flip Selection` button
 
 # Image preview
