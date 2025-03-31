@@ -85,35 +85,16 @@
     - Only available when `Enable Capture Downloads` is enabled
     - Observe downloads from `webRequest` API instead of `downloads` API
     - Only MIME Type `Application/*` will be captured
-- **Always Capture Downloads** *Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)*
-    - Always capture browser downloads excepted exclude rules
-    - Only available when `Enable Capture Downloads` is enabled
-- **Include File Size Above**
-    - Capture downlods those file size are above target value
-    - Type: `Integer`
-    - Priority: `6`
-- **Exclude File Size Below**
+- **Exclude File Size**
     - Ignore downlods those file size are below target value
     - Type: `Integer`
-    - Priority: `3`
-- **Inlucde Hosts**
-    - Only available when `Enable Capture Downloads` is enabled
-    - Priority: `4`
-    - Add `*` will work the same as `Always Capture Downloads`
-    - Use [match pattern](MatchPattern) to capture downloads
 - **Exclude Hosts**
     - Only available when `Enable Capture Downloads` is enabled
-    - Priority: `1`
     - Add `*` will ignore all downloads
     - Use [match pattern](MatchPattern) to skip downloads
-- **Include File Extensions**
-    - Only available when `Enable Capture Downloads` is enabled
-    - Add `*` will work the same as `Always Capture Downloads`
-    - Priority: `5`
 - **Exclude File Extensions**
     - Only available when `Enable Capture Downloads` is enabled
     - Add `*` will ignore all downloads
-    - Priority: `2`
 
 # JSON-RPC options
 
