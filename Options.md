@@ -78,8 +78,7 @@
 
 ## Capture Browser Downloads
 - **Enable Capture Downloads**
-    - Use match and exclude rules to capture browser downloads
-    - Priority: `0`
+    - If disabled, it won't capture browser downloads
 - **Enable Capture Web Request**
     - *Firefox only*
     - Only available when `Enable Capture Downloads` is enabled
