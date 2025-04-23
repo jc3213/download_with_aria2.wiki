@@ -6,6 +6,7 @@
     - *required for **aria2c_jsonrpc_call***
 
 ## Code sample
+```javascript
 function aria2JsonrpcEcho() {
     return new Promise((resolve, reject) => {
         let connect = (event) => {
