@@ -7,32 +7,28 @@
 
 ## Code sample
 ```javascript
-(() => {
-    // Handle response from the content script
-    const connect = (event) => {
-        if (event.data.extension_name && event.data.extension_version) {
-            clearTimeout(timer);
+function aria2JsonrpcEcho() {
+    return new Promise((resolve, reject) => {
+        let connect = (event) => {
+            if (event.data.extension_name && event.data.extension_version) {
+                clearTimeout(timer);
+                window.removeEventListener('message', connect);
+                resolve(event.data.message);
+            }
+        };
+        let timer = setTimeout(() => {
             window.removeEventListener('message', connect);
-            window.aria2Call = (url, options = {}) => self.postMessage({ aria2c: 'aria2c_jsonrpc_call', params: [{ url, options }] });
-            console.log(event.data.message); // Use `alert` if you'd like visual notification
-        }
-    };
+            reject(new Error('"Download With Aria2" has not been installed'));
+        }, 30000);
+        window.addEventListener('message', connect);
+        window.postMessage({ aria2c: 'aria2c_jsonrpc_echo' });
+    });
+}
 
-    // Set a timer if no response is recieved
-    const timer = setTimeout(() => {
-        window.removeEventListener('message', connect);
-        console.error('"Download With Aria2" is not installed'); // Use `alert` if you'd like visual notification
-    }, 30000);
-
-    // Add event listener to handle the echo response
-    window.addEventListener('message', connect);
-
-    // Send echo to browser extension "Download with Aria2"
-    window.postMessage({ aria2c: 'aria2c_jsonrpc_echo' });
-})();
-
-aria2Call( url );
-aria2Call( url , options );
+// 使用示例
+aria2JsonrpcEcho()
+    .then(response => console.log("Success: ", response))
+    .catch(error => console.error("Failure: ", error));
 ```
 
 
