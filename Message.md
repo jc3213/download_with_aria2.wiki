@@ -25,7 +25,6 @@ function aria2JsonrpcEcho() {
     });
 }
 
-// 使用示例
 aria2JsonrpcEcho()
     .then(response => console.log("Success: ", response))
     .catch(error => console.error("Failure: ", error));
