@@ -11,7 +11,7 @@ function aria2JsonrpcEcho() {
     return new Promise((resolve, reject) => {
         let connect = (event) => {
             let { aria2c, name, version } = event.data;
-            if (aria2c === 'aria2c_jsonrpc_reply') {
+            if (aria2c === 'aria2c_response_echo') {
                 clearTimeout(timer);
                 window.removeEventListener('message', connect);
                 resolve({ name, version });
