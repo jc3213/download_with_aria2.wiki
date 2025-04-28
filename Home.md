@@ -1,4 +1,4 @@
-# First of all
+# Installation
 - Download [aria2 download utility](/aria2/aria2/releases/latest)
 - Start `aria2` with json-rpc enabled
     - Download and run batchscript [aria2c.cmd](https://github.com/jc3213/aria2.js/tree/main/cli)
