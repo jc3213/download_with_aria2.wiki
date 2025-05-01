@@ -35,7 +35,7 @@ aria2JsonrpcEcho()
 ## aria2c_jsonrpc_call
 ```javascript
 const params = [ {url, options}, {url, options}, ..., {url, options} ];
-window.postMessage({ aria2c: `aria2c_jsonrpc_call', params });
+window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params });
 ```
 - url: string *required*
 - options: object *optional*
