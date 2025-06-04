@@ -7,22 +7,24 @@
 
 ## Code sample
 ```javascript
+let channel;
+
 function aria2JsonrpcEcho() {
     return new Promise((resolve, reject) => {
-        let connect = (event) => {
+        channel = new BroadcastChannel('DownloadWithAria2');
+        channel.onmessage = (event) => {
             let { aria2c, name, version } = event.data;
-            if (aria2c === 'aria2c_response_echo') {
+            if (aria2c === "aria2c_response_echo") {
                 clearTimeout(timer);
-                window.removeEventListener('message', connect);
                 resolve({ name, version });
             }
         };
         let timer = setTimeout(() => {
-            window.removeEventListener('message', connect);
-            reject(new Error('"Download With Aria2" has not been installed!'));
+            channel.close();
+            channel = null;
+            reject( new Error( '"Download With Aria2" is either not installed, disabled, or outdated (must be v4.16.2.3422 or higher).' ) );
         }, 5000);
-        window.addEventListener('message', connect);
-        window.postMessage({ aria2c: 'aria2c_jsonrpc_echo' });
+        channel.postMessage({ aria2c: "aria2c_jsonrpc_echo" });
     });
 }
 
