@@ -29,8 +29,8 @@ function aria2JsonrpcEcho() {
 }
 
 aria2JsonrpcEcho()
-    .then(response => console.log("Success: ", response))
-    .catch(error => console.error("Failure: ", error));
+    .then(response => console.log(`Success: ${JSON.stringify(response, null, 4)}`))
+    .catch(error => console.error(`Failure: ${error.message}`));
 ```
 
 
