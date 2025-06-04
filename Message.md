@@ -46,7 +46,7 @@ aria2JsonrpcEcho()
 
 ### aria2c_jsonrpc_call
 ```javascript
-const params = [ {url, options}, {url, options}, ..., {url, options} ];
+let params = [ {url, options}, {url, options}, ..., {url, options} ];
 channel.postMessage({ aria2c: 'aria2c_jsonrpc_call', params });
 ```
 - url: string *required*
