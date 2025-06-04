@@ -1,9 +1,19 @@
 ## Syntax
-- aria2c *required*
+```javascript
+let channel = new BroadcastChannel('DownloadWithAria2');
+let message = { aria2c, params };
+channel.onmessage = ( event: event[] => void );
+channel.postMessage(message);
+```
+
+## Properties
+- aria2c
+    - **required**
     - [aria2c_jsonrpc_echo](#code-sample)
     - [aria2c_jsonrpc_call](#aria2c_jsonrpc_call)
 - params
-    - *required for **aria2c_jsonrpc_call***
+    - only for `aria2c_jsonrpc_call`
+    - **required**
 
 ## Code sample
 ```javascript
@@ -34,10 +44,10 @@ aria2JsonrpcEcho()
 ```
 
 
-## aria2c_jsonrpc_call
+### aria2c_jsonrpc_call
 ```javascript
 const params = [ {url, options}, {url, options}, ..., {url, options} ];
-window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params });
+channel.postMessage({ aria2c: 'aria2c_jsonrpc_call', params });
 ```
 - url: string *required*
 - options: object *optional*
