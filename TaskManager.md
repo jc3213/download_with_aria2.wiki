@@ -5,56 +5,52 @@
 - `Ctrl`+`S`: trigger `Options` button
 
 # Main menu
-- **Queue**
-    - Open [Queue Filter](#queue-filter)
-- **Purge**
-    - Clear **Stopped** queue
-- Running Status
-    - **Active**
-        - Concurrent `active` task numbers
-    - **Waiting**
-        - All `waiting`, and `paused` task numbers
-    - **Stopped**
-        - All `complete`, `removed`, and `error` task numbers
-    - **DL Speed**
-        - Current global download speed
-    - **UL Speed**
-        - Current global upload speed
 - **New DL**
     - Open [New Download](/jc3213/download_with_aria2/wiki/NewDownload) window
+- **Purge**
+    - Clear **Stopped** queue
 - **Options**
     - Open [options](/jc3213/download_with_aria2/wiki/Options) window
 
-# Queue filter
-- Downloading
-- Wait in Queue
-- Download Paused
-- Completed
-- Download Stopped
-- Error Occured
+# Task Queue
+- **Downloading**
+   - List all tasks with status `active`
+- **Waiting in Queue**
+   - List all tasks with status `waiting`
+- **Download Paused**
+   - List all tasks with status `paused`
+- **Completed**
+   - List all tasks with status `complete`
+- **Download Stopped**
+   - List all tasks with status `removed`
+- **Error Occured**
+   - List all tasks with status `error`
 
-# Task queues
-- `Downloading`
-   - Tasks those status are `active`
-- `Wait in Queue`
-   - Tasks those status are `waiting`
-- `Download Paused`
-   - Tasks those status are `paused`
-- `Completed`
-   - Tasks those status are `complete`
-- `Download Stopped`
-   - Tasks those status are `removed`
-- `Error Occured`
-   - Tasks those status are `error`
+# System Status
+- **Language**
+    - *Disabled*
+    - This will follow the browser's setting
+- **Version**
+    - The version of aria2 JSON-RPC
+- **Active**
+    - Concurrent `active` task numbers
+- **Waiting**
+    - All `waiting`, and `paused` task numbers
+- **Stopped**
+    - All `complete`, `removed`, and `error` task numbers
+- **DL Speed**
+    - Current global download speed
+- **UL Speed**
+    - Current global upload speed
 
-# Task session
+# Task Session
 - **Task name**
 - `🖥️` Downloaded size
 - `⏲️` Estimated time
 - `📦` Total file size
 - `📶️` Connections
     - Normal: connections to server
-    - Bit-torrent: connections to seeds (connections to peers)
+    - Bit-torrent: connections to peers (connections to seeds)
 - `⏬` Download speed
 - `⏫` Upload speed
     - *Not available for normal download*
@@ -85,7 +81,7 @@
 - **Remove Unselected Files**
     - *Only available for bit-torrent downloads*
 
-## Task files
+## Task Files
 - File index
     - Click to select/unselect file
     - Selected: Blue
@@ -94,15 +90,12 @@
 - File size
 - Complete ratio
 
-## Task uris
-- **New download uri**
-    - **New uri**
-    - `➕` Click to add the **new uri** to the download
+## Task URIs
+- **New download URI**
+    - *New URI*
+    - `➕` Click to add the *New URI* to the download
 - **Download uris**
-    - Uri
-        - Uri used for downloading
-    - Used
-        - Live connections to the uri
-    - Waiting
-        - Suspended connections to the uri
+    - *URI*
+        - URI used for downloading
+        - Click the URI to copy it to clipboard
 - *Only available for normal downloads*
