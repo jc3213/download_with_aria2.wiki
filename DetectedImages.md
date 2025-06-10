@@ -23,7 +23,6 @@
 
 # Options
 - **Referer**
-- **User Agent**
-- **Proxy Server**
+    - *Hidden*
 - **Download Folder**
-- **Max Connections per Server**
+- **Proxy Server**
