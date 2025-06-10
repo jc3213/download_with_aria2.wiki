@@ -1,4 +1,5 @@
 # Keyboard shortcuts
+- `ESC`: close the window
 - `Ctrl`+`Enter`: trigger `Submit` button
 - `Ctrl`+`S`: trigger `Options` button
 - `Ctrl`+`A`: trigger `Select All` button
