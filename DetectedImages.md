@@ -6,6 +6,9 @@
 - `Ctrl`+`E`: trigger `Select None` button
 - `Ctrl`+`R`: trigger `Flip Selection` button
 
+# Screenshot
+![Detected Images](https://github.com/user-attachments/assets/6ee6ffcc-dcd8-465c-9ab1-e3ad3db63bca)
+
 # Image preview
 - Click on images to select/unselect them
 
