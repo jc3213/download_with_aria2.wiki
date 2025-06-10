@@ -42,20 +42,19 @@
     - Show a notification when a new download starts
 - **When Download Complete**
     - Show a notification when a download completes
-    - *Not available in Manifest V3*
 
 ## Request Headers
 - **Override User Agent**
-    - Override user agent for all downloads
-- **User Agent**
-    - The preffered User-Agent string`
+    - Use preferred *User Agent* for all downloads
+- **Input Fieal**
+    - The preffered *User Agent* string
 - **Exclude Domains**
     - The exceptional rules for `Request Headers`
     - Add `*` will disable the `Request Headers` function
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Download Directory
-- `Input field`
+- `Input Field`
     - The preferred download directory for downloads created by this extension
     - Only available when `Use Download Directory` is enabled
 - **Use Download Directory**
@@ -68,12 +67,10 @@
         - Only available when `Enable Capture Web Request` is disabled
 
 ## Proxy Server
-- `Input field`
+- `Input Field`
     - The preferred proxy server that will be added to downloads based on `Includes Domains` or `Always Use Proxy Server`
-- **Always Use Proxy Server** *Deprecated since [4.11.0.2780](https://github.com/jc3213/download_with_aria2/releases/tag/4.11.0.2780)*
-    - Always add proxy server to all new downloads
 - **Include Hosts**
-    - Add `*` will work the same as **Always Use Proxy Server**
+    - Add `*` will always use *Proxy Server* for new downloads
     - Read about [match pattern](MatchPattern)
 
 ## Capture Browser Downloads
