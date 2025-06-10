@@ -3,6 +3,9 @@
 - `Ctrl`+`D`: trigger `New DL` button
 - `Ctrl`+`S`: trigger `Options` button
 
+# Screenshot
+![TaskManagerInTab.png](https://github.com/user-attachments/assets/ae9f6bf4-b29f-4d6a-9619-905960ecb704)
+
 # Main menu
 - **New DL**
     - Open [New Download](/jc3213/download_with_aria2/wiki/NewDownload) window
