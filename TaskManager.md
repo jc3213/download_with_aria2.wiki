@@ -1,5 +1,4 @@
 # Keyboard shortcuts
-- `Ctrl`+`Q`: trigger `Queue` button
 - `Ctrl`+`R`: trigger `Purge` button
 - `Ctrl`+`D`: trigger `New DL` button
 - `Ctrl`+`S`: trigger `Options` button
