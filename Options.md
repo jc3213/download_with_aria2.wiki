@@ -65,6 +65,7 @@
     - Save files into the directory where the browser saves
         - Only available when `Use Download Directory` and `Enable Capture Downloads` are enabled
         - Only available when `Enable Capture Web Request` is disabled
+        - Override preferred download directory setting
 
 ## Proxy Server
 - `Input Field`
