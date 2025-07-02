@@ -54,18 +54,19 @@
     - Read about [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern)
 
 ## Download Directory
-- `Input Field`
-    - The preferred download directory for downloads created by this extension
-    - Only available when `Use Download Directory` is enabled
-- **Use Download Directory**
-    - Save files into any directory that user has defined
-    - If an invalid directory path is defined, the files will be saved into aria2c's default download directory
+- **Manage Download Directory**
+    - Once enabled, all files will be save into the directory in the **Input Field** below
+    - Files will be saved where `aria2c.exe` exists, if the **Input Field**'s value is invalid or a relative path
 - **Follow Browser Behavior**
     - *Firefox only*
     - Save files into the directory where the browser saves
         - Only available when `Use Download Directory` and `Enable Capture Downloads` are enabled
         - Only available when `Enable Capture Web Request` is disabled
         - Override preferred download directory setting
+- `Input Field`
+    - The preferred download directory for downloads created by this extension
+    - Only available when `Manage Download Directory` is enabled
+    - Only available when `Follow Browser Behavior` is disabled
 
 ## Proxy Server
 - `Input Field`
