@@ -55,7 +55,7 @@
 
 ## Download Directory
 - **Manage Download Directory**
-    - Once enabled, all files will be save into the directory in the **Input Field** below
+    - Once enabled, all downloads from this extension will be save into the directory in the **Input Field** below
     - Files will be saved where `aria2c.exe` exists, if the **Input Field**'s value is invalid or a relative path
 - **Follow Browser Behavior**
     - *Firefox only*
