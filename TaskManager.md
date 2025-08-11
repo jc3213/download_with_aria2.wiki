@@ -1,7 +1,8 @@
 # Keyboard shortcuts
-- `Ctrl`+`R`: trigger `Purge` button
+- `Ctrl`+`E`: trigger `Purge` button
 - `Ctrl`+`D`: trigger `New DL` button
-- `Ctrl`+`S`: trigger `Options` button
+- `Ctrl`+`Q`: trigger `Options` button
+- `Ctrl`+`S`: trigger `💾` after changed task options
 
 # Screenshot
 ![TaskManagerInTab.png](https://github.com/user-attachments/assets/ae9f6bf4-b29f-4d6a-9619-905960ecb704)
@@ -59,6 +60,9 @@
 - **Task menu**
     - `❌` Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
     - `⚙️` Click to open [task details](#task-options) for the download
+    - `💾` Click to save all modified task options
+        - Hidden if no changes
+        - *Only available for **active**, and **waiting** downloads*
     - `♻️` Click to restart **complete**, **removed**, and **error** downloads
         - *Not available for bit-torrent download*
 - **Progress bar**
@@ -71,7 +75,7 @@
     - Limit maximum upload speed for this download session
     - *Not available for normal download*
 - **Proxy Server**
-    - `🔖` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
+    - `⚡️` add `Proxy Server` in [extension options](/jc3213/download_with_aria2/wiki/Options#advanced) to this download
 - **Download Sections**
     - *Only available for normal downloads*
 - **Section Size**
@@ -87,7 +91,6 @@
 - File index
     - Click to select/unselect file
     - Selected: Blue
-    - Click `Save` button to change seleted files
 - File name
 - File size
 - Complete ratio
