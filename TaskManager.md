@@ -59,7 +59,8 @@
     - *Not available for normal download*
 - **Task menu**
     - `❌` Click to stop **active** downloads, or remove **waiting** and **stopped** downloads
-    - `⚙️` Click to open [task details](#task-options) for the download
+    - `⚙️` Click to toggle [task options](#task-options) for the download
+        - Will discard any unsaved changes when close [task options](#task-options)
     - `💾` Click to save all modified task options
         - Hidden if no changes
         - *Only available for **active**, and **waiting** downloads*
