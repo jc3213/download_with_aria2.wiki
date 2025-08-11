@@ -1,6 +1,7 @@
 # Keyboard shortcuts
+- `ESC`: close the window
+- `Ctrl`+`Tab`: switch `Download Mode`
 - `Ctrl`+`Enter`: trigger `Submit` button
-- `Alt`+`S`: trigger `Submit` button
 
 # Screenshot
 ![New Download - URLs](https://github.com/user-attachments/assets/f6487cd0-a9bc-4536-a5f3-cadd4d6a017f)
