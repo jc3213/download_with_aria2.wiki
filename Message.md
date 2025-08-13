@@ -15,7 +15,7 @@
             let id = crypto.randomUUID();
             let timer = setTimeout(() => {
                 callMap.delete(id);
-                reject(new Error('Request time out'));
+                reject( new Error('"Download With Aria2" is either not installed, disabled, or outdated (must be higher than v4.16.4.3450).') );
             }, 3000);
             callMap.set(id, (result) => {
                 clearTimeout(timer);
