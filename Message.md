@@ -1,7 +1,7 @@
 ## Syntax
 - aria2c *required*
-    - [aria2c_jsonrpc_echo](#code-sample)
-    - [aria2c_jsonrpc_call](#aria2c_jsonrpc_call)
+    - [aria2c_status](#code-sample)
+    - [aria2c_download](#aria2c_download)
 - params
     - *required for **aria2c_jsonrpc_call***
 
@@ -26,22 +26,23 @@
         });
     };
 
-    window.addEventListener('message', ({ data }) => {
-        if (data.aria2c !== 'aria2c_response_echo') {
-            return;
-        }
-        let { id, params } = data;
-        callMap.get(id)(params);
+    const handler = {
+        'aria2c_response': (id, result) => callMap.get(id)(result)
+    };
+
+    window.addEventListener('message', (event) => {
+        let { aria2c, id, result } = event.data
+        handler[aria2c]?.(id, result);
     });
 })();
 
-aria2Call('aria2c_jsonrpc_echo')
+aria2Call('aria2c_status')
     .then(response => console.log("Success: ", response))
     .catch(error => console.error("Failure: ", error));
 ```
 
 
-## aria2c_jsonrpc_call
+## aria2c_download
 ```javascript
 const params = [ {url, options}, {url, options}, ..., {url, options} ];
 window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params });
