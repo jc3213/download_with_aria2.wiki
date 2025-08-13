@@ -39,13 +39,17 @@
 aria2Call('aria2c_manifest')
     .then(result => console.log("Success: ", result.name, result.version))
     .catch(error => console.error("Failure: ", error));
+
+aria2Call('aria2c_download', [{url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'}])
+    .then(result => console.log("Success: ", result))
+    .catch(error => console.error("Failure: ", error));
 ```
 
 
 ## aria2c_download
 ```javascript
 const params = [ {url, options}, {url, options}, ..., {url, options} ];
-window.postMessage({ aria2c: 'aria2c_jsonrpc_call', params });
+window.postMessage({ aria2c: 'aria2c_download', params });
 ```
 - url: string *required*
 - options: object *optional*
