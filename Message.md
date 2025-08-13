@@ -27,7 +27,7 @@
     };
 
     window.addEventListener('message', ({ data }) => {
-        if (data.aria2c !== 'response') {
+        if (data.aria2c !== 'aria2c_response_echo') {
             return;
         }
         let { id, params } = data;
