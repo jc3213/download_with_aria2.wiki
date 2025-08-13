@@ -1,6 +1,6 @@
 ## Syntax
 - aria2c *required*
-    - [aria2c_status](#code-sample)
+    - [aria2c_manifest](#code-sample)
     - [aria2c_download](#aria2c_download)
 - params
     - *required for **aria2c_jsonrpc_call***
@@ -36,8 +36,8 @@
     });
 })();
 
-aria2Call('aria2c_status')
-    .then(response => console.log("Success: ", response))
+aria2Call('aria2c_manifest')
+    .then(result => console.log("Success: ", result.name, result.version))
     .catch(error => console.error("Failure: ", error));
 ```
 
