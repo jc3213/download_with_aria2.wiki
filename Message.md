@@ -12,7 +12,7 @@
 
     window.aria2Call = function (aria2c, params) {
         return new Promise((resolve, reject) => {
-            let id = Date.now();
+            let id = crypto.randomUUID();
             let timer = setTimeout(() => {
                 callMap.delete(id);
                 reject(new Error('Request time out'));
