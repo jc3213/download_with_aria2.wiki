@@ -1,11 +1,4 @@
-## Syntax
-- aria2c *required*
-    - [aria2c_status](#code-sample)
-    - [aria2c_download](#aria2c_download)
-- params
-    - *required for **aria2c_jsonrpc_call***
-
-## Code sample
+## Code Injection
 ```javascript
 (() => {
     const callMap = new Map();
@@ -35,22 +28,23 @@
         handler[aria2c]?.(id, result);
     });
 })();
-
-aria2Call('aria2c_status')
-    .then(response => console.log("Success: ", response.manifest.name, response.manifest.version))
-    .catch(error => console.error("Failure: ", error));
-
-aria2Call('aria2c_download', [{url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'}])
-    .then(response => console.log("Success: ", response))
-    .catch(error => console.error("Failure: ", error));
 ```
+## Syntax
+- aria2Call(method: [method](#method), params[params](#params));
 
-
-## aria2c_download
+### method
+- **aria2c_status**
 ```javascript
-const params = [ {url, options}, {url, options}, ..., {url, options} ];
-window.postMessage({ aria2c: 'aria2c_download', params });
+let response = await aria2Call("aria2c_status");
+// { storage, jsonrpc, version, manifest }
 ```
-- url: string *required*
-- options: object *optional*
-    - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+
+- **aria2c_download**
+···javascript
+let response = await aria2Call('aria2c_download', [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }]);
+// { jsonrpc: '2.0', id: *randomUUID*, result: *array[]*, error: *array[]* };
+```
+    - url: *string*
+        - url for downloading
+    - options: *object*
+        - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
