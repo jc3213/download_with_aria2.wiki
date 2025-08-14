@@ -37,11 +37,11 @@
 })();
 
 aria2Call('aria2c_status')
-    .then(result => console.log("Success: ", result.manifest.name, result.manifest.version))
+    .then(response => console.log("Success: ", response.manifest.name, response.manifest.version))
     .catch(error => console.error("Failure: ", error));
 
 aria2Call('aria2c_download', [{url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'}])
-    .then(result => console.log("Success: ", result))
+    .then(response => console.log("Success: ", response))
     .catch(error => console.error("Failure: ", error));
 ```
 
