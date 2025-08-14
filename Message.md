@@ -30,7 +30,12 @@
 })();
 ```
 ## Syntax
-- aria2Call(method: [method](#method), params[params](#params));
+```javascript
+aria2Call(method: [method](#method), params[params](#params));
+```
+- [method](#method)
+- [params](#params)
+    - required for **aria2c_download**
 
 ### method
 - **aria2c_status**
