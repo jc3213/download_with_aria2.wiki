@@ -1,6 +1,6 @@
 ## Syntax
 - aria2c *required*
-    - [aria2c_manifest](#code-sample)
+    - [aria2c_status](#code-sample)
     - [aria2c_download](#aria2c_download)
 - params
     - *required for **aria2c_jsonrpc_call***
@@ -36,8 +36,8 @@
     });
 })();
 
-aria2Call('aria2c_manifest')
-    .then(result => console.log("Success: ", result.name, result.version))
+aria2Call('aria2c_status')
+    .then(result => console.log("Success: ", result.manifest.name, result.manifest.version))
     .catch(error => console.error("Failure: ", error));
 
 aria2Call('aria2c_download', [{url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'}])
