@@ -31,7 +31,7 @@
 ```
 ## Syntax
 ```javascript
-aria2Call(method: [method](#method), params[params](#params));
+aria2Call(method, params);
 ```
 - [method](#method)
 - [params](#params)
