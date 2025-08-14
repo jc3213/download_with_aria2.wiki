@@ -47,7 +47,7 @@ let response = await aria2Call("aria2c_status");
 - **aria2c_download**
 ```javascript
 let response = await aria2Call('aria2c_download', [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }]);
-// { jsonrpc: '2.0', id: *randomUUID*, result: *array[]*, error: *array[]* };
+// { jsonrpc: '2.0', id, result, error };
 ```
 
 ### params
