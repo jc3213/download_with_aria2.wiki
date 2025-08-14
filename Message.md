@@ -45,11 +45,16 @@ let response = await aria2Call("aria2c_status");
 ```
 
 - **aria2c_download**
-···javascript
+```javascript
 let response = await aria2Call('aria2c_download', [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }]);
 // { jsonrpc: '2.0', id: *randomUUID*, result: *array[]*, error: *array[]* };
 ```
-    - url: *string*
-        - url for downloading
-    - options: *object*
-        - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+
+### params
+```javascript
+let params = [{ url, options }, { url, options }, ..., { url, options }];
+```
+- url: *string*
+    - url for downloading
+- options: *object*
+    - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
