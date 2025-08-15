@@ -46,6 +46,7 @@ window.postMessage({ aria2c: "aria2c_download", params: [{ url: 'https://github.
         download: (params) => callback('aria2c_download', params)
     };
 })();
+```
 
 ## Method
 - **status**
