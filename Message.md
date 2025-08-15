@@ -1,3 +1,14 @@
+## Syntax
+- **aria2c_status**
+```javascript
+window.postMessage({ aria2c: "aria2c_status" });
+```
+
+- **aria2c_download**
+```javascript
+window.postMessage({ aria2c: "aria2c_download", params: [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }] });
+```
+
 ## Code Injection
 ```javascript
 (() => {
@@ -5,11 +16,9 @@
         return;
     }
 
-    window.aria2Bridge = true;
-
     const callMap = new Map();
 
-    window.aria2Call = function (aria2c, params) {
+    const callback = (aria2c, params) => {
         return new Promise((resolve, reject) => {
             let id = crypto.randomUUID();
             let timer = setTimeout(() => {
@@ -25,35 +34,37 @@
         });
     };
 
-    const handler = {
-        'aria2c_response': (id, result) => callMap.get(id)(result)
-    };
-
     window.addEventListener('message', (event) => {
         let { aria2c, id, result } = event.data
-        handler[aria2c]?.(id, result);
+        if (aria2c === 'aria2c_response') {
+            callMap.get(id)(result);
+        }
     });
+
+    const status = () => callback('aria2c_status');
+
+    const download = (params) => callback('aria2c_download', params);
+
+    window.aria2Bridge = { status, download };
 })();
-```
-## Syntax
-```javascript
-aria2Call(method, params);
-```
-- [method](#method)
-- [params](#params)
-    - required for **aria2c_download**
 
-### method
-- **aria2c_status**
+## Method
+- **status**
 ```javascript
-let response = await aria2Call("aria2c_status");
-// { storage, jsonrpc, version, manifest }
+let response = await aria2Bridge.status();
+// { storage, manifest, jsonrpc, version }
 ```
 
-- **aria2c_download**
+- **download**
 ```javascript
-let response = await aria2Call('aria2c_download', [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }]);
+let response = await aria2Bridge.download(params);
 // { jsonrpc: '2.0', id, result, error };
+```
+
+```javascript
+aria2Bridge.download([{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }])
+    .then((response) => console.log('Download succeeded', response)
+    .catch((error) => console.error(error));
 ```
 
 ### params
