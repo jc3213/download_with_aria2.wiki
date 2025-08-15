@@ -41,11 +41,10 @@ window.postMessage({ aria2c: "aria2c_download", params: [{ url: 'https://github.
         }
     });
 
-    const status = () => callback('aria2c_status');
-
-    const download = (params) => callback('aria2c_download', params);
-
-    window.aria2Bridge = { status, download };
+    window.aria2Bridge = {
+        status: () => callback('aria2c_status'),
+        download: (params) => callback('aria2c_download', params)
+    };
 })();
 
 ## Method
