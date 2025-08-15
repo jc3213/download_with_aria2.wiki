@@ -1,6 +1,12 @@
 ## Code Injection
 ```javascript
 (() => {
+    if (window.aria2Bridge) {
+        return;
+    }
+
+    window.aria2Bridge = true;
+
     const callMap = new Map();
 
     window.aria2Call = function (aria2c, params) {
