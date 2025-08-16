@@ -1,23 +1,21 @@
 ## postMessage
 - **aria2c_status**
 ```javascript
-window.postMessage({ aria2c: "aria2c_status" });
+window.postMessage({ aria2c: "aria2c_status", id: string"" });
 ```
 
 - **aria2c_download**
 ```javascript
-window.postMessage({ aria2c: "aria2c_download", params: [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }] });
+window.postMessage({ aria2c: "aria2c_download", id: string"", params: [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }] });
 ```
 
 ## response
 - **aria2c_response**
 ```javascript
 window.addEventListener('message', (event) => {
-    let { aria2c, id, result } = event.data;
+    let { aria2c, id: string"", result: object{} } = event.data;
     if (aria2c === 'aria2c_response') {
         callback(id, result);
-        // id: string: random UUID
-        // result: object{}
     }
 });
 ```
