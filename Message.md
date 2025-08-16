@@ -63,7 +63,7 @@ window.addEventListener('message', (event) => {
 - **status**
 ```javascript
 let response = await aria2Bridge.status();
-// { storage, manifest, jsonrpc, version }
+// { storage, manifest, options, version }
 ```
 
 - **download**
