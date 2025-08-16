@@ -1,4 +1,4 @@
-## Syntax
+## postMessage
 - **aria2c_status**
 ```javascript
 window.postMessage({ aria2c: "aria2c_status" });
@@ -7,6 +7,14 @@ window.postMessage({ aria2c: "aria2c_status" });
 - **aria2c_download**
 ```javascript
 window.postMessage({ aria2c: "aria2c_download", params: [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }] });
+```
+
+## response
+- **aria2_response**
+```javascript
+window.addEventListener('message', (event) => {
+    let { aria2, id, result } = event.data;
+});
 ```
 
 ## Code Injection
