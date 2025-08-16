@@ -10,10 +10,15 @@ window.postMessage({ aria2c: "aria2c_download", params: [{ url: 'https://github.
 ```
 
 ## response
-- **aria2_response**
+- **aria2c_response**
 ```javascript
 window.addEventListener('message', (event) => {
-    let { aria2, id, result } = event.data;
+    let { aria2c, id, result } = event.data;
+    if (aria2c === 'aria2c_response') {
+        callback(id, result);
+        // id: string: random UUID
+        // result: object{}
+    }
 });
 ```
 
