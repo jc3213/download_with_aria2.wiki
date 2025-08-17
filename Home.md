@@ -50,9 +50,9 @@
 - Open [detected images](DetectedImages) window
 
 # Content and message
-- **Content script** run at `document-idle`
-- Send message
+- **Content script** run at `document-start`
 - Receive message
+- Send response
 - Read [Wiki:Message](message)
 
 # Alternative Manager
