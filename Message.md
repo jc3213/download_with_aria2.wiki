@@ -34,7 +34,7 @@ window.addEventListener('message', (event) => {
             let id = crypto.randomUUID();
             let timer = setTimeout(() => {
                 callMap.delete(id);
-                reject( new Error('"Download With Aria2" is either not installed, disabled, or outdated (must be higher than v4.16.4.3450).') );
+                reject( new Error('"Download With Aria2" is either not installed, disabled, or lower than v4.16.4.3450.') );
             }, 3000);
             callMap.set(id, (result) => {
                 clearTimeout(timer);
@@ -45,11 +45,13 @@ window.addEventListener('message', (event) => {
         });
     };
 
+    const dispatch = {
+        'aria2c_response': (result, id) => callMap.get(id)(result)
+    };
+
     window.addEventListener('message', (event) => {
-        let { aria2c, id, result } = event.data
-        if (aria2c === 'aria2c_response') {
-            callMap.get(id)(result);
-        }
+        let { aria2c, id, result } = event.data;
+        dispatch[aria2c]?.(result, id);
     });
 
     window.aria2Bridge = {
