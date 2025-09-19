@@ -71,7 +71,7 @@ let response = await aria2Bridge.status();
 - **download**
 ```javascript
 let response = await aria2Bridge.download(params);
-// { jsonrpc: '2.0', id, result, error };
+// [{ jsonrpc: '2.0', id, result, error }];
 ```
 
 ```javascript
