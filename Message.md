@@ -76,7 +76,10 @@ let response = await aria2Bridge.download(params);
 
 ```javascript
 aria2Bridge.download([{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }])
-    .then((response) => console.log('Download succeeded', response))
+    .then(([{ result, error }]) => {
+        if (error) throw Promise.reject(error);
+        console.log('Download succeeded', result);
+    })
     .catch((error) => console.error(error));
 ```
 
