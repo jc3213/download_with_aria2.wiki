@@ -16,7 +16,7 @@ MatchPattern is used to test `Referer` of the download, or `URL` of the download
 | com              | ✅              | ❌              | ✅   | ❌           |
 | org              | ❌              | ❌              | ❌   | ✅           |
 | youtube          | ❌              | ❌              | ❌   | ❌           |
-| telegram         | ❌              | ❌              | ❌   | ❌           |
+| www              | ❌              | ❌              | ❌   | ❌           |
 
 ## file extension
 
