@@ -1,5 +1,5 @@
 # How to use
-Match pattern is used for matching the `hostname` of the **referer** of the download
+MatchPattern is used to test `Referer` of the download, or `URL` of the download if `Referer` is empty
 
 ## hostname
 
