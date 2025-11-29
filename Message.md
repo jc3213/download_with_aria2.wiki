@@ -71,12 +71,12 @@ let response = await aria2Bridge.status();
 - **download**
 ```javascript
 let response = await aria2Bridge.download(params);
-// [{ jsonrpc: '2.0', id, result, error }];
+// { jsonrpc: '2.0', id, result, error };
 ```
 
 ```javascript
 aria2Bridge.download([{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }])
-    .then(([{ result, error }]) => {
+    .then(({ result, error }) => {
         if (error) throw error;
         console.log('Download succeeded', result);
     })
