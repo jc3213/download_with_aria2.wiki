@@ -45,13 +45,11 @@ window.addEventListener('message', (event) => {
         });
     };
 
-    const dispatch = {
-        'aria2c_response': (result, id) => callMap.get(id)(result)
-    };
-
     window.addEventListener('message', (event) => {
         let { aria2c, id, result } = event.data;
-        dispatch[aria2c]?.(result, id);
+        if (aria2c === 'aria2c_response') {
+            callMap.get(id)?.(result);
+        }
     });
 
     window.aria2Bridge = {
