@@ -31,7 +31,7 @@ window.addEventListener('message', (event) => {
 
     const callback = (aria2c, params) => {
         return new Promise((resolve, reject) => {
-            let id = crypto.randomUUID();
+            let id = (Math.random() + Math.random()).toString(36);
             let timer = setTimeout(() => {
                 callMap.delete(id);
                 reject( new Error('"Download With Aria2" is either not installed, disabled, or lower than v4.17.0.3548.') );
