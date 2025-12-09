@@ -73,7 +73,7 @@ let response = await aria2Bridge.download(params);
 ```
 
 ```javascript
-aria2Bridge.download([{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }])
+aria2Bridge.download(['https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'])
     .then(({ result, error }) => {
         if (error) throw error;
         console.log('Download succeeded', result);
@@ -84,6 +84,9 @@ aria2Bridge.download([{ url: 'https://github.com/jc3213/download_with_aria2/arch
 ### params
 ```javascript
 let params = [{ url, options }, { url, options }, ..., { url, options }];
+```
+```javascript
+let params = [url, url, url, ..., url];
 ```
 - url: *string*
     - url for downloading
