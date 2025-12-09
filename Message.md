@@ -83,10 +83,10 @@ aria2Bridge.download(['https://github.com/jc3213/download_with_aria2/archive/ref
 
 ### params
 ```javascript
-let params = [{ url, options }, { url, options }, ..., { url, options }];
+let params = [url, url, url, ..., url];
 ```
 ```javascript
-let params = [url, url, url, ..., url];
+let params = [{ url, options }, { url, options }, ..., { url, options }];
 ```
 - url: *string*
     - url for downloading
