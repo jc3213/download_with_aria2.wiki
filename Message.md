@@ -1,12 +1,21 @@
 ## postMessage
 - **aria2c_status**
 ```javascript
-window.postMessage({ aria2c: "aria2c_status", id: string"" });
+window.postMessage({
+    aria2c: "aria2c_status",
+    id: string""
+});
 ```
 
 - **aria2c_download**
 ```javascript
-window.postMessage({ aria2c: "aria2c_download", id: string"", params: [{ url: 'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip' }] });
+window.postMessage({
+    aria2c: "aria2c_download",
+    id: string"",
+    params: [
+        'https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'
+    ]
+});
 ```
 
 ## response
