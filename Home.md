@@ -1,7 +1,7 @@
 # First of all
 - Download [aria2 download utility](/aria2/aria2/releases/latest)
 - Start `aria2` with json-rpc enabled
-    - Download and run batchscript [aria2c.cmd](https://github.com/jc3213/aria2.js/tree/main/cli)
+    - Download and run batchscript [aria2c.cmd](/jc3213/aria2.js/tree/main/cli)
     - Run `aria2c.exe` with parameters [document](//aria2.github.io/manual/en/html/aria2c.html#rpc-options)
         - `--enable-rpc=true` ***required***
         - `--rpc-allow-origin-all=true`
@@ -39,22 +39,21 @@
 - Event: `When Download Complete`
 
 # Proxy server for download
-- Use [match pattern](https://github.com/jc3213/download_with_aria2/wiki/MatchPattern) for auto-proxy
+- Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) for auto-proxy
 
 # Capture browser downloads
-- File size
-- File extensions
-- File host domains
+- Exclude rules based on
+    - File size
+    - File extensions
+    - File host domains
 
 # Download all images
 - Open [detected images](DetectedImages) window
 
 # Content and message
 - **Content script** run at `document-start`
-- Receive message
-- Send response
-- Read [Wiki:Message](message)
+- Read [Wiki:Message](message) for more details
 
 # Alternative Manager
-- [Aria2 WebUI](https://ziahamza.github.io/webui-aria2/)
-- [AriaNG](https://aria2ng.github.io/)
+- [Aria2 WebUI](//ziahamza.github.io/webui-aria2/)
+- [AriaNG](//aria2ng.github.io/)
