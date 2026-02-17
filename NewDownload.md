@@ -4,7 +4,7 @@
 - `Ctrl`+`Enter`: trigger `Submit` button
 
 # Screenshot
-<img width="1280" height="800" alt="New Download" src="https://github.com/user-attachments/assets/032d68b9-fbc7-4b65-91bb-b54cfa8cd198" />
+![New Download](https://github.com/user-attachments/assets/032d68b9-fbc7-4b65-91bb-b54cfa8cd198)
 
 # Download information
 - **Add Files**
