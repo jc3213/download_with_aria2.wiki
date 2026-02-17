@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 - `ESC`: close the window
-- `Ctrl`+`` ` ``: toggle `Download Mode`
+- `Ctrl`+`` ` ``: trigger `Add Files` button
 - `Ctrl`+`Enter`: trigger `Submit` button
 
 # Screenshot
