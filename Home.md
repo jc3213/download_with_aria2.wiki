@@ -39,7 +39,7 @@
 - Event: `When Download Complete`
 
 # Proxy server for download
-- Protocol: `http` or `https`
+- Use [match pattern](https://github.com/jc3213/download_with_aria2/wiki/MatchPattern) for auto-proxy
 
 # Capture browser downloads
 - File size
