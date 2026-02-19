@@ -4,7 +4,7 @@ MatchPattern is used to elavuate Hostnames or Filenames
 - `example.com`
    - Matches `www.example.com`, `example.com`
    - Doesn't Match `test-example.com`, `www.example.com.cn`
-- `.zip`
+- `zip`
    - Matches `main.zip`, `sample.zip`
 
 | Match Pattern ↓  | www.youtube.com | www.facebook.net | x.com | telegram.org |
@@ -19,12 +19,10 @@ MatchPattern is used to elavuate Hostnames or Filenames
 | www              | ❌              | ❌              | ❌   | ❌           |
 
 
-| Match Pattern ↓  | myfile.zip | test-file.log | winrar64.exe | 
-|------------------|-----------------|------------------|-------|
-| *                | ✅              | ✅              | ✅   |
-| zip              | ✅              | ❌              | ❌   |
-| log              | ❌              | ✅              | ❌   |
-| exe              | ❌              | ❌              | ✅   |
-| rar              | ❌              | ❌              | ❌   |
-| .zip             | ❌              | ❌              | ❌   |
-| test-file        | ❌              | ❌              | ❌   |
+| Match Pattern ↓  | myfile.zip | myscript.js| winrar64.exe | aria2-assist.user.js |
+|------------------|------------|------------|--------------|----------------------|
+| *                | ✅        | ✅         | ✅           | ✅                  |
+| zip              | ✅        | ❌         | ❌           | ❌                  |
+| js               | ❌        | ✅         | ❌           | ✅                  |
+| exe              | ❌        | ❌         | ✅           | ❌                  |
+| user.js          | ❌        | ❌         | ❌           | ✅                  |
