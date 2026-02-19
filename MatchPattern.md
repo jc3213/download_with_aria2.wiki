@@ -1,11 +1,11 @@
 # How to use
-MatchPattern is used to test `Referer` of the download, or `URL` of the download if `Referer` is empty
-
-## hostname
+MatchPattern is used to elavuate Hostnames or Filenames
 
 - `example.com`
    - Matches `www.example.com`, `example.com`
    - Doesn't Match `test-example.com`, `www.example.com.cn`
+- `.zip`
+   - Matches `main.zip`, `sample.zip`
 
 | Match Pattern ↓  | www.youtube.com | www.facebook.net | x.com | telegram.org |
 |------------------|-----------------|------------------|-------|--------------|
@@ -18,7 +18,6 @@ MatchPattern is used to test `Referer` of the download, or `URL` of the download
 | youtube          | ❌              | ❌              | ❌   | ❌           |
 | www              | ❌              | ❌              | ❌   | ❌           |
 
-## file extension
 
 | Match Pattern ↓  | myfile.zip | test-file.log | winrar64.exe | 
 |------------------|-----------------|------------------|-------|
