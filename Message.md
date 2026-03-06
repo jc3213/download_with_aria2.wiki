@@ -36,28 +36,30 @@ window.addEventListener('message', (event) => {
         return;
     }
 
-    const callMap = new Map();
+    let aria2 = 0;
 
-    const callback = (aria2c, params) => {
+    let calls = {};
+
+    let callback = (aria2c, params) => {
         return new Promise((resolve, reject) => {
-            let id = crypto.randomUUID();
+            let id = ++aria2;
             let timer = setTimeout(() => {
-                callMap.delete(id);
+                delete calls[id];
                 reject( new Error('"Download With Aria2" is either not installed, disabled, or lower than v4.17.0.3548.') );
             }, 3000);
-            callMap.set(id, (result) => {
+            calls[id] = (result) => {
                 clearTimeout(timer);
-                callMap.delete(id);
+                delete calls[id];
                 resolve(result);
-            });
+            }
             window.postMessage({ aria2c, id, params });
         });
     };
 
     window.addEventListener('message', (event) => {
-        let { aria2c, id, result } = event.data;
+        let { aria2c,id, result } = event.data;
         if (aria2c === 'aria2c_response') {
-            callMap.get(id)?.(result);
+            calls[id]?.(result);
         }
     });
 
