@@ -1,4 +1,4 @@
-## postMessage
+## Usage
 - **aria2c_status**
 ```javascript
 window.postMessage({
@@ -18,7 +18,7 @@ window.postMessage({
 });
 ```
 
-## response
+## Response
 - **aria2c_response**
 ```javascript
 window.addEventListener('message', (event) => {
@@ -29,70 +29,43 @@ window.addEventListener('message', (event) => {
 });
 ```
 
-## Code Injection
+## Code injection
+- [inject.js](https://jc3213.github.io/download_with_aria2/inject.js)
+- Browser extension
 ```javascript
-(() => {
-    if (window.aria2Bridge) {
-        return;
-    }
-
-    let aria2 = 0;
-
-    let calls = {};
-
-    let callback = (aria2c, params) => {
-        return new Promise((resolve, reject) => {
-            let id = ++aria2;
-            let timer = setTimeout(() => {
-                delete calls[id];
-                reject( new Error('"Download With Aria2" is either not installed, disabled, or lower than v4.17.0.3548.') );
-            }, 3000);
-            calls[id] = (result) => {
-                clearTimeout(timer);
-                delete calls[id];
-                resolve(result);
-            }
-            window.postMessage({ aria2c, id, params });
-        });
-    };
-
-    window.addEventListener('message', (event) => {
-        let { aria2c,id, result } = event.data;
-        if (aria2c === 'aria2c_response') {
-            calls[id]?.(result);
-        }
-    });
-
-    window.aria2Bridge = {
-        status: () => callback('aria2c_status'),
-        download: (params) => callback('aria2c_download', params)
-    };
-})();
+chrome.tabs.executeScript(tabId, { file: "inject.js" });  // Manifest V2
+```
+```javascript
+chrome.scripting.executeScript({ target: { tabId }, files: ["inject.js"] });  // Manifest V3
 ```
 
-## Method
+- Userscript
+```javascript
+// @require     https://jc3213.github.io/download_with_aria2/inject.js#sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q==
+```
+```javascript
+const inject = document.createElement("script");
+inject.src = "https://jc3213.github.io/download_with_aria2/inject.js";
+inject.integrity = "sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q==";
+inject.crossOrigin = "anonymous"; 
+inject.onload = () => inject.remove();
+document.body.appendChild(inject);
+```
+
+### Method
 - **status**
 ```javascript
-let response = await aria2Bridge.status();
+let response = await aria2c.status();
 // { storage, manifest, options, version }
 ```
 
 - **download**
 ```javascript
-let response = await aria2Bridge.download(params);
+let response = await aria2c.download(params);
 // { jsonrpc: '2.0', id, result, error };
 ```
 
-```javascript
-aria2Bridge.download(['https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'])
-    .then(({ result, error }) => {
-        if (error) throw error;
-        console.log('Download succeeded', result);
-    })
-    .catch((error) => console.error(error));
-```
-
-### params
+#### params
 ```javascript
 let params = [url, url, url, ..., url];
 ```
@@ -103,3 +76,13 @@ let params = [{ url, options }, { url, options }, ..., { url, options }];
     - url for downloading
 - options: *object*
     - [aria2 options](https://aria2.github.io/manual/en/html/aria2c.html#options)
+
+#### Code sample
+```javascript
+aria2c.download(['https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'])
+    .then(({ result, error }) => {
+        if (error) throw error;
+        console.log('Download succeeded', result);
+    })
+    .catch((error) => console.error(error));
+```
