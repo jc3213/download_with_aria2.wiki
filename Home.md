@@ -17,11 +17,11 @@
     - Click `⚙️`
     - Choose `Manage Extension Shortcuts`
 - [Activate the extension](/jc3213/download_with_aria2/wiki/TaskManager)
-    - Default: `Alt`+`Shift`+`A`
 - [Open options](/jc3213/download_with_aria2/wiki/Options)
-    - Default: `Alt`+`Shift`+`S`
 - [Open new download](/jc3213/download_with_aria2/wiki/NewDownload)
-    - Defalut: `Alt`+`Shift`+`D`
+- [Toggle download capture exception for current host](/jc3213/download_with_aria2/wiki/Options#capture-browser-downloads)
+- [Toggle headers forwarding exception for current host](/jc3213/download_with_aria2/wiki/Options#request-headers)
+- [Toggle auto-proxy exception for current host](/jc3213/download_with_aria2/wiki/Options#proxy-server)
 
 # Running status indicator
 - Idle: **Empty**
