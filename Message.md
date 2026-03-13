@@ -39,6 +39,14 @@ chrome.tabs.executeScript(tabId, { file: "inject.js" });  // Manifest V2
 chrome.scripting.executeScript({ target: { tabId }, files: ["inject.js"] });  // Manifest V3
 ```
 
+- HTML
+```javascript
+<script src="https://jc3213.github.io/download_with_aria2/inject.js"
+        integrity="sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q=="
+        crossorigin="anonymous">
+</script>
+```
+
 - Userscript
 ```javascript
 // @require     https://jc3213.github.io/download_with_aria2/inject.js#sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q==
