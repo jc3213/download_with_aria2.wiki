@@ -31,13 +31,6 @@ window.addEventListener('message', (event) => {
 
 ## Code injection
 - [inject.js](https://jc3213.github.io/download_with_aria2/inject.js)
-- Browser extension
-```javascript
-chrome.tabs.executeScript(tabId, { file: "inject.js" });  // Manifest V2
-```
-```javascript
-chrome.scripting.executeScript({ target: { tabId }, files: ["inject.js"] });  // Manifest V3
-```
 
 - HTML
 ```javascript
@@ -47,10 +40,7 @@ chrome.scripting.executeScript({ target: { tabId }, files: ["inject.js"] });  //
 </script>
 ```
 
-- Userscript
-```javascript
-// @require     https://jc3213.github.io/download_with_aria2/inject.js#sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q==
-```
+- Javascript
 ```javascript
 const inject = document.createElement("script");
 inject.src = "https://jc3213.github.io/download_with_aria2/inject.js";
@@ -58,6 +48,19 @@ inject.integrity = "sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb
 inject.crossOrigin = "anonymous"; 
 inject.onload = () => inject.remove();
 document.body.appendChild(inject);
+```
+
+- Browser extension
+```javascript
+chrome.tabs.executeScript(tabId, { file: "inject.js" });  // Manifest V2
+```
+```javascript
+chrome.scripting.executeScript({ target: { tabId }, files: ["inject.js"] });  // Manifest V3
+```
+
+- Userscript
+```javascript
+// @require     https://jc3213.github.io/download_with_aria2/inject.js#sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q==
 ```
 
 ### Method
