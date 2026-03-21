@@ -66,7 +66,7 @@ chrome.scripting.executeScript({ target: { tabId }, files: ["inject.js"] });  //
 - **status**
 ```javascript
 let response = await aria2c.status();
-// { storage, manifest, options, version }
+// manifest.json
 ```
 
 - **download**
