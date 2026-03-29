@@ -3,11 +3,12 @@
 - `Ctrl`+`A`: trigger `Select All` button
 - `Ctrl`+`E`: trigger `Select None` button
 - `Ctrl`+`F`: trigger `Select Flip` button
+- `Ctrl`+`R` or `F5`: trigger `♻` button
 - `Ctrl`+`S`: trigger `Submit` button
 - `Ctrl`+`Q`: trigger `Options` button
 
 # Screenshot
-![Detected Images](https://github.com/user-attachments/assets/6ee6ffcc-dcd8-465c-9ab1-e3ad3db63bca)
+<img width="1280" height="800" alt="DetectedImages" src="https://github.com/user-attachments/assets/85e6c3f7-e7cc-472a-a674-c53c85397be9" />
 
 # Preview
 - Mouse over images to show preview
@@ -20,6 +21,8 @@
     - Deselect all images
 - **Flip Selection**
     - Deselect selected images and select all other images
+- **♻**
+    - Reload all images only
 - **Submit**
     - Download all selected images
 - **Options**
