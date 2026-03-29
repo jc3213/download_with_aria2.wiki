@@ -8,7 +8,7 @@
 - `Ctrl`+`Q`: trigger `Options` button
 
 # Screenshot
-<img width="1280" height="800" alt="DetectedImages" src="https://github.com/user-attachments/assets/85e6c3f7-e7cc-472a-a674-c53c85397be9" />
+![DetectedImages](https://github.com/user-attachments/assets/85e6c3f7-e7cc-472a-a674-c53c85397be9)
 
 # Preview
 - Mouse over images to show preview
