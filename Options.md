@@ -3,6 +3,10 @@
 - `Ctrl`+`Z`: trigger `Undo` button
 - `Ctrl`+`Y`: trigger `Redo` button
 
+# Screenshot
+![Options:JSON-RPC](https://github.com/user-attachments/assets/73253db0-6685-4ace-8a48-5fa37faf3084)
+![Options:Extension](https://github.com/user-attachments/assets/73253db0-6685-4ace-8a48-5fa37faf3084)
+
 # Extension options
 
 ## Default Options
