@@ -1,10 +1,9 @@
 # Keyboard shortcuts
-- `ESC`: close the window
 - `Ctrl`+`` ` ``: trigger `Add Files` button
 - `Ctrl`+`S`: trigger `Submit` button
 
 # Screenshot
-![New Download](https://github.com/user-attachments/assets/032d68b9-fbc7-4b65-91bb-b54cfa8cd198)
+![New Download](https://github.com/user-attachments/assets/4557eef8-4ab1-4486-8df4-f648116bceb5)
 
 # Download information
 - **Add Files**
