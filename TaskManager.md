@@ -5,7 +5,8 @@
 - `Ctrl`+`S`: trigger `💾` after changed task options
 
 # Screenshot
-![TaskManagerInTab.png](https://github.com/user-attachments/assets/ae9f6bf4-b29f-4d6a-9619-905960ecb704)
+![TaskManager:Toolbar](https://github.com/user-attachments/assets/fb096db0-d421-4b84-a8ee-9719e703e45c)
+![TaskManager:NewTab](https://github.com/user-attachments/assets/ba29a63c-15fe-4ded-951d-8bb19bb13614)
 
 # Main menu
 - **New DL**
