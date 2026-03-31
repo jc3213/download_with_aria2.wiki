@@ -1,5 +1,4 @@
 # Keyboard shortcuts
-- `ESC`: close the window
 - `Ctrl`+`A`: trigger `Select All` button
 - `Ctrl`+`E`: trigger `Select None` button
 - `Ctrl`+`F`: trigger `Select Flip` button
