@@ -41,12 +41,10 @@ window.addEventListener('message', (event) => {
 
 - Javascript
 ```javascript
-const inject = document.createElement("script");
-inject.src = "https://jc3213.github.io/download_with_aria2/inject.js";
-inject.integrity = "sha512-GlG/srJd4raj3P4ZEioaf6lZAeEpgslB0CKYzqsi+WbsWYRBh33Zb9gs1KpmhU5xLKTyMForjgLKR6TQzmRX5Q==";
-inject.crossOrigin = "anonymous"; 
-inject.onload = () => inject.remove();
-document.body.appendChild(inject);
+const script = document.createElement("script");
+const inject = await fetch("https://jc3213.github.io/download_with_aria2/inject.js");
+script.textContent = await inject.text();
+document.body.appendChild(script);
 ```
 
 - Browser extension
