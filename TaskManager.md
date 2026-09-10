@@ -2,6 +2,7 @@
 - `Ctrl`+`E`: trigger `Purge` button
 - `Ctrl`+`D`: trigger `New DL` button
 - `Ctrl`+`Q`: trigger `Options` button
+- `Ctrl`+`F`: toggle `task filter`
 - `Ctrl`+`S`: trigger `💾` after changed task options
 
 # Screenshot
