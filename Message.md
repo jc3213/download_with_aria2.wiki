@@ -56,7 +56,6 @@ const aria2Bridge = (function() {
 
     function listener(event) {
         let message = event.data;
-        let aria2c = message.aria2c;
 
         if (message.aria2c !== 'aria2c_response') {
             return;
