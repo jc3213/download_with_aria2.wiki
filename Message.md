@@ -115,9 +115,17 @@ let params = [{ url, options }, { url, options }, ..., { url, options }];
 #### Code sample
 ```javascript
 aria2Bridge.download(['https://github.com/jc3213/download_with_aria2/archive/refs/heads/main.zip'])
-    .then(({ result, error }) => {
-        if (error) throw error;
-        console.log('Download succeeded', result);
+    .then(function(response) {
+        let result = response.result;
+
+        if (result) {
+            console.log('Download succeeded', result);
+            return;
+        }
+
+        throw new Error(response.error);        
     })
-    .catch((error) => console.error(error));
+    .catch(function(error) {
+        console.error(error);
+    });
 ```
