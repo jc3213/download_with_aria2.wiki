@@ -31,44 +31,59 @@ window.addEventListener('message', (event) => {
 
 ## Code injection
 ```javascript
-(function() {
-    let calls = {};
+const aria2Bridge = (function() {
+    let pending = new Map();
     let count = 0;
 
-    function callback(aria2c, params) {
+    function broadcast(aria2c, params) {
+        let id = count++;
+
         return new Promise(function(resolve, reject) {
-            let id = ++count;
             let timer = setTimeout(function() {
-                delete calls[id];
+                pending.delete(id);
                 reject( new Error('"Download With Aria2" is either not installed, disabled, or lower than v4.17.0.3548.') );
             }, 3000);
-            calls[id] = function(result) {
+
+            pending.set(id, function(result) {
                 clearTimeout(timer);
-                delete calls[id];
+                pending.delete(id);
                 resolve(result);
-            };
+            });
+
             window.postMessage({ aria2c, id, params });
         });
-    };
+    }
 
     function listener(event) {
-        let { aria2c, id, result } = event.data;
-        if (aria2c === 'aria2c_response') {
-            calls[id]?.(result);
+        let message = event.data;
+        let aria2c = message.aria2c;
+
+        if (message.aria2c !== 'aria2c_response') {
+            return;
+        }
+
+        let id = message.id;
+        let handler = pending.get(id);
+
+        if (handler) {
+            handler(message.result);
         }
     }
 
-    if (self.aria2BridgeListener) {
+    if (typeof window.aria2BridgeListener === 'function') {
         window.removeEventListener('message', self.aria2BridgeListener);
     }
 
     window.addEventListener('message', listener);
+    window.aria2BridgeListener = listener;
 
-    self.aria2BridgeListener = listener;
-
-    self.aria2Bridge = {
-        status: () => callback('aria2c_status'),
-        download: (params) => callback('aria2c_download', params)
+    return {
+        status() {
+            return broadcast('aria2c_status');
+        },
+        download(params) {
+            return broadcast('aria2c_download', params);
+        }
     };
 })();
 ```
