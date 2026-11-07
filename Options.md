@@ -87,16 +87,15 @@
     - Only available when `Enable Capture Downloads` is enabled
     - Observe downloads from `webRequest` API instead of `downloads` API
     - Only MIME Type `Application/*` will be captured
-- **Exclude File Size**
-    - Ignore downlods those file size are below target value
-    - Type: `Integer`
+- **Include Hosts**
+    - Only available when `Enable Capture Downloads` is enabled
+    - Add `*` will capture all downloads
+    - Use [match pattern](MatchPattern) to skip downloads
 - **Exclude Hosts**
     - Only available when `Enable Capture Downloads` is enabled
     - Add `*` will ignore all downloads
     - Use [match pattern](MatchPattern) to skip downloads
-- **Exclude File Extensions**
-    - Only available when `Enable Capture Downloads` is enabled
-    - Add `*` will ignore all downloads
+    - Higher priority than **Include Hosts**
 
 # JSON-RPC options
 
