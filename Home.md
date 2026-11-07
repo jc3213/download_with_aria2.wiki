@@ -42,9 +42,9 @@
 - Use [match pattern](/jc3213/download_with_aria2/wiki/MatchPattern) for auto-proxy
 
 # Capture browser downloads
+- Include rules based on
+    - File host domains
 - Exclude rules based on
-    - File size
-    - File extensions
     - File host domains
 
 # Download all images
