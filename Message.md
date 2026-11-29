@@ -64,13 +64,13 @@ const aria2Bridge = (function() {
         let id = message.id;
         let handler = pending.get(id);
 
-        if (handler) {
+        if (handler !== undefined) {
             handler(message.result);
         }
     }
 
     if (typeof window.aria2BridgeListener === 'function') {
-        window.removeEventListener('message', self.aria2BridgeListener);
+        window.removeEventListener('message', window.aria2BridgeListener);
     }
 
     window.addEventListener('message', listener);
