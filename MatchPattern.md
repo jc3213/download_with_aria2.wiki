@@ -11,7 +11,7 @@ MatchPattern is used to elavuate Hostnames or Filenames
 |------------------|-----------------|------------------|-------|--------------|
 | *                | ✅              | ✅              | ✅   | ✅           |
 | youtube.com      | ✅              | ❌              | ❌   | ❌           |
-| facebook.com     | ❌              | ✅              | ❌   | ❌           |
+| facebook.net     | ❌              | ✅              | ❌   | ❌           |
 | x.com            | ❌              | ❌              | ✅   | ❌           |
 | com              | ✅              | ❌              | ✅   | ❌           |
 | org              | ❌              | ❌              | ❌   | ✅           |
